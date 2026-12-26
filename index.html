@@ -1,0 +1,1533 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chartwise • XAUUSD</title>
+<meta name="description" content="Learn how to read market structure, practise on simulated charts and plan around Australian session times.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MCA0MCI+PHJlY3Qgd2lkdGg9IjQwIiBoZWlnaHQ9IjQwIiBmaWxsPSIjNjc0NmVjIiByeD0iMTIiLz48cGF0aCBkPSJNOSAyN3YtN203LjMgOVYxM203LjQgMTBWMTBNMzEgMjB2LTciIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2Utd2lkdGg9IjMuOSIvPjwvc3ZnPgo=" type="image/svg+xml">
+<style>:root{--ink:#151a2d;--muted:#657087;--purple:#6644e9;--wash:#f0edff;--line:#e2e5ee;--bg:#f6f7fb;--green:#079d89;--shadow:0 2px 4px rgba(30,32,66,.025);color:var(--ink);font:16px/1.54 "Inter","Segoe UI Variable Text","Segoe UI",system-ui,sans-serif;letter-spacing:-.012em;background:var(--bg)}
+*{box-sizing:border-box}
+body,h1,h2,h3,p{margin:0}
+button,select,input,textarea{font:inherit;color:inherit;letter-spacing:inherit}
+button,a,input,textarea,select{-webkit-tap-highlight-color:transparent}
+a,button{text-decoration:none;color:inherit;cursor:pointer}
+button{padding:0;background:none;border:none}
+button:disabled{cursor:default}
+:focus-visible{outline:3px solid #9f8af8;outline-offset:3px}
+svg,img{display:block}
+.icon,.pair{flex-shrink:0}
+h1,h2,h3,.logo{letter-spacing:-.034em;line-height:1.25;font-weight:690}
+h1{font-size:2.18rem}
+h2{font-size:1.28rem}
+h3{font-size:1.06rem;letter-spacing:-.022em}
+p{line-height:1.63;color:#475168}
+.row,.logo,nav,nav a,.lesson,.progressLink,.mobilemenu,.location,.tabs,.tabs a,.chartbar,.btn,.bare,.text,.bottom,.meta,.search,.filters,.bookmarks,.field,.progressrow,.settings{display:flex;align-items:center;gap:9px}
+.between,.bottom,.chartbar,.progressrow{justify-content:space-between}
+.wrap{width:min(91.4%,1340px);margin-inline:auto}
+#top{background:#fff;border-bottom:1px solid var(--line)}
+.head{display:flex;align-items:center;justify-content:space-between;height:76px;gap:26px}
+.logo{font-size:1.52rem;letter-spacing:-.05em;gap:10px;font-weight:740}
+nav{gap:clamp(20px,2.5vw,46px);height:100%}
+nav a{height:100%;position:relative;color:#596277;font-size:.96rem;font-weight:560;gap:8px}
+nav a.active,nav a:hover,.violet,.text,.lesson.on,.tabs .highlight,.tabs a:hover,.source,.bare:hover,.progressLink:hover,.location:hover,.settings:hover{color:var(--purple)}
+nav a.active:after,.tabs .highlight:after{content:"";height:3px;position:absolute;bottom:-1px;left:0;right:0;border-radius:3px 3px 0 0;background:var(--purple)}
+.controls{gap:19px}
+.location{color:#596277;font-size:.89rem;font-weight:500;gap:7px}
+.location b{color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}
+.sep{display:block;width:1px;height:19px;background:var(--line)}
+.settings,.bare{justify-content:center;color:#535d73;border-radius:9px;width:36px;height:36px}
+.settings{width:37px;height:37px;border-radius:50%;background:#f2f3f9}
+.bare:hover,.settings:hover{background:var(--wash)}
+.learn{margin-top:32px;display:grid;grid-template-columns:clamp(277px,22.7vw,308px) minmax(0,1fr);gap:clamp(20px,2.1vw,32px);align-items:start}
+.card{border:1px solid var(--line);background:white;border-radius:18px;box-shadow:var(--shadow)}
+.outline{position:sticky;top:18px}
+.course{padding:25px 23px 23px;border-bottom:1px solid var(--line)}
+.course h2{margin-bottom:18px;font-size:1.29rem;font-weight:675}
+.secondary,.muted,.progressrow span{font-size:.873rem;color:var(--muted);line-height:1.5}
+.course strong{color:var(--purple);font-weight:650}
+progress{appearance:none;display:block;width:100%;height:7px;overflow:hidden;border-radius:9px;background:#eceef5;border:0;margin-top:11px}
+progress::-webkit-progress-bar{background:#eceef5;border-radius:9px}
+progress::-webkit-progress-value{background:var(--purple);border-radius:9px}
+progress::-moz-progress-bar{background:var(--purple)}
+.mobilemenu{display:none}
+.items{display:grid;padding:14px 12px;gap:4px}
+.lesson,.progressLink{min-height:49px;gap:13px;font-size:.955rem;font-weight:510;letter-spacing:-.016em;color:#3c465b;border-radius:10px;padding:11px 13px}
+.lesson svg,.progressLink svg{color:#6a758b}
+.lesson.on svg,.lesson:hover svg,.progressLink:hover svg{color:inherit}
+.lesson:hover{background:var(--bg);color:var(--purple)}
+.lesson.on{background:var(--wash);font-weight:625}
+.lesson i{margin-left:auto;border-radius:50%;width:16px;height:16px;flex-shrink:0}
+.todo{border:1.5px dashed #bbc2d2}
+.present{border:1.7px solid var(--purple);position:relative}
+.present:before{content:"";position:absolute;inset:3px;background:var(--purple);border-radius:50%}
+.half{border:1.5px solid var(--purple);background:linear-gradient(90deg,#af9cf8 50%,#fff 50%)}
+.pass{display:grid;place-items:center;background:var(--green)}
+.pass svg{color:white!important;stroke-width:2.8}
+.progressLink{width:100%;border-top:1px solid var(--line);border-radius:0;min-height:64px;padding-inline:25px;font-size:.93rem;font-weight:590}
+.progressLink svg:last-child{margin-left:auto}
+.maincol{min-width:0}
+.module{padding:30px clamp(24px,2.6vw,40px) 29px}
+.modulehead{gap:16px;align-items:flex-start}
+.module h1{margin-top:8px}
+.module h1 span{font-weight:550;color:var(--muted)}
+.meta{gap:6px;font-size:.865rem;font-weight:500;color:var(--muted)}
+.meta span{font-size:.8rem;font-weight:710;letter-spacing:.085em;color:var(--purple)}
+.meta i{width:3px;height:3px;border-radius:50%;background:#a4abbd;margin:0 5px}
+.acts{gap:11px}
+.btn,.text{font-size:.915rem;font-weight:590;justify-content:center;gap:8px;line-height:1.35}
+.btn{padding:11px 17px;border:1px solid #dbdfea;background:white;border-radius:10px;box-shadow:0 1px 2px #14163408;min-height:42px;color:#39445a;transition:background .15s,border .15s}
+.btn.note{font-size:.885rem;padding:9px 14px;min-height:38px;white-space:nowrap}
+.btn:hover{background:#f8f7ff;border-color:#b8aaf5;color:var(--purple)}
+.btn.primary{background:var(--purple);color:white;border-color:var(--purple)}
+.btn.primary:hover{background:#5836cf}
+.btn.primary:disabled{background:#b8adea;border-color:#b8adea}
+.text:hover,.source:hover{text-decoration:underline}
+.tabs{gap:32px;border-bottom:1px solid var(--line);margin:16px 0 21px}
+.tabs a{font-size:.95rem;font-weight:575;position:relative;gap:8px;color:#657086;padding:11px 1px 14px;white-space:nowrap}
+.tabs .highlight:after{height:2.5px}
+.intro{font-size:1.03rem;line-height:1.67;color:#3c465b;margin-bottom:21px}
+.chartbox{background:white;border:1px solid #dfe3ee;border-radius:14px;overflow:hidden}
+.chartbar{min-height:56px;padding:9px 18px;font-size:.935rem;border-bottom:1px solid #eef0f5}
+.chartbar .sep{margin:0 4px;height:16px}
+.chartbar .row{gap:9px}
+.chartbar .bare{width:26px;height:30px}
+.chartbar b{letter-spacing:-.015em;font-weight:660}
+.tf{font-weight:560;color:#434d63}
+.sim{background:#f2f4f8;color:#677188;font-weight:530;font-size:.765rem;line-height:1;padding:6px 9px;border-radius:6px}
+.toggle{font-size:.87rem;font-weight:500;color:#535c73}
+.toggle i{height:19px;width:33px;border-radius:20px;background:#c5cada;position:relative}
+.toggle i:after{content:"";position:absolute;height:13px;width:13px;border-radius:50%;background:white;top:3px;left:3px;transition:left .18s}
+.toggle[aria-checked=true] i{background:var(--purple)}
+.toggle[aria-checked=true] i:after{left:17px}
+.stage{position:relative}
+.plot{height:clamp(296px,24vw,380px);position:relative;user-select:none;cursor:crosshair;font-variant-numeric:tabular-nums;letter-spacing:0}
+.ohlc{position:absolute;top:4px;left:10px;background:#fffefefa;box-shadow:0 1px 4px #19223a10;padding:4px 9px;color:#434d63;display:none;pointer-events:none;font-size:.8rem;font-weight:540;font-variant-numeric:tabular-nums;border-radius:6px}
+.zoomed{overflow:hidden}
+.chartbox.fullscreen{position:fixed;inset:3vh 3vw;z-index:12;box-shadow:0 0 0 100vmax #14162a85;display:flex;flex-direction:column}
+.fullscreen .stage{flex:1;overflow:auto}
+.fullscreen .plot{height:100%}
+.fullscreen .hist,.fullscreen .timeline{max-width:960px;margin:4vh auto}
+.keys{display:grid;grid-template-columns:1fr 1fr;gap:34px;margin:26px 0}
+.keys h3{display:flex;align-items:center;gap:10px;font-size:1.06rem}
+.keys i{height:11px;width:11px;border-radius:4px;background:var(--purple)}
+.keys i.key1{background:var(--green)}
+.keys p,.reading p,.tip,.below p,.tradeform p,.review p,.definition p,.entry p,.inside p{margin-top:8px}
+.keys p{font-size:1rem;line-height:1.59;color:#576277}
+.reading,.bottom{border-top:1px solid var(--line);padding-top:24px}
+.tip,.feedback,.risk{padding:16px 18px;border-radius:11px;line-height:1.6;margin-top:19px}
+.tip{background:#f5f3ff;display:flex;gap:11px;color:#4c4471}
+.tip svg{color:var(--purple);margin-top:2px}
+.bottom{margin-top:27px}
+footer{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:20px 3px 35px;font-size:.818rem;color:var(--muted)}
+footer .text{color:#606a80;font-size:inherit;font-weight:500;flex-shrink:0}
+.question{line-height:1.45;font-size:1.22rem;letter-spacing:-.021em;margin:20px 0}
+.field{font-size:.91rem;font-weight:590;align-items:stretch;flex-direction:column;gap:7px;min-width:0}
+select,input,textarea,.search{border:1px solid #dce0eb;border-radius:9px;background:white;min-height:44px;padding:10px 13px;font-size:1rem;font-weight:440;color:#333e55;max-width:100%;min-width:0;line-height:1.4}
+select{appearance:none;cursor:pointer;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23576178' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-position:right 13px center;background-repeat:no-repeat;padding-right:38px}
+.candleSelect{margin-top:20px}
+.feedback p{margin:4px 0 0;color:inherit;line-height:1.55}
+.good,.risk{background:#e5faf3;color:#0c6756}
+.bad{background:#fff3e5;color:#874112}
+.quizhead{color:var(--muted);font-size:.915rem}
+.answers{display:grid;gap:12px}
+.answers button{display:flex;align-items:center;gap:14px;padding:14px;border-radius:12px;text-align:left;border:1px solid var(--line)}
+.answers i{display:grid;place-items:center;width:33px;height:33px;font-style:normal;font-size:.9rem;font-weight:630;background:#f1f3f8;color:var(--muted);border-radius:8px;flex-shrink:0}
+.answers button:hover:not(:disabled){border-color:var(--purple)}
+.answers button.correct{background:#e8faf5;border-color:var(--green)}
+.answers button.incorrect{background:#fff4ee;border-color:#ec967b}
+.finish,.empty{text-align:center;padding:40px 20px}
+.empty{margin:22px 0}
+.empty svg,.medal{margin:0 auto 17px;color:var(--purple)}
+.medal{display:grid;place-items:center;border-radius:50%;background:var(--wash);width:72px;height:72px}
+.finish p,.empty p{margin:9px 0 20px}
+.finish .row{justify-content:center;flex-wrap:wrap}
+.hist,.timeline{padding:21px 24px}
+.hrow{padding:8px;min-height:39px;display:grid;grid-template-columns:85px 1fr 60px;align-items:center;gap:8px;width:100%;text-align:left;border-radius:5px;font-variant-numeric:tabular-nums}
+.flow .hrow{grid-template-columns:80px 1fr 1fr 60px}
+.hrow:first-child{font-size:.875rem;color:var(--muted)}
+.hrow>:last-child{text-align:right}
+.hrow b{font-weight:525}
+.hrow.va{background:#f5f3ff}
+.hrow.peak{background:#e8e2ff;color:var(--purple)}
+.bid,.ask{padding:4px 13px;background:linear-gradient(90deg,#d4f6ed var(--w),transparent var(--w))}
+.bid{text-align:right;background:linear-gradient(-90deg,#fce0e1 var(--w),transparent var(--w))}
+.volume{display:block;height:21px;background:#ac9bee;border-radius:0 4px 4px 0}
+.peak .volume{background:var(--purple)}
+.letters{display:flex;gap:3px}
+.letters i{display:grid;place-items:center;width:min(15%,37px);border-radius:4px;font-style:normal;font-weight:600;background:#eae7f9;color:#6351af}
+.peak .letters i{background:var(--purple);color:white}
+.interactive button:hover,.interactive button.selected{background:#f2f0ff;box-shadow:0 0 0 2px #947cea inset}
+.narrow{max-width:975px;width:90%;margin:auto}
+.pagetitle{margin:38px 0 26px}
+.pagetitle p{margin-top:8px}
+.pad{padding:28px 32px}
+.pad .timeline{padding:24px 0 0;margin-top:17px;border-top:1px solid var(--line)}
+.filters{align-items:flex-end;gap:16px}
+.filters .field,.filters .search{flex:1}
+.filters .btn{min-height:44px}
+.scale{display:flex;justify-content:space-between;font-size:.8rem;color:var(--muted);margin:23px 0 9px;font-variant-numeric:tabular-nums}
+.market{padding:11px 0;width:100%;display:block}
+.market .row{font-size:.96rem}
+.market .row span,.overlap span{font-variant-numeric:tabular-nums}
+small{font-size:.765rem;color:var(--muted)}
+.rail{margin-top:8px;border-radius:6px;background:#f1f3f9;height:18px;position:relative}
+.rail div{background:#159bb8;border-radius:5px;position:absolute;height:100%}
+.m1 .rail div{background:var(--purple)}
+.m2 .rail div{background:var(--green)}
+.overlap{display:flex;gap:12px;justify-content:space-between;background:var(--wash);padding:14px 16px;border-radius:9px;color:#4e35a7;margin-top:19px;flex-wrap:wrap}
+.timeline .secondary,.hist .secondary{margin-top:15px}
+.below{margin-top:20px}
+.below .text,.definition .text{display:inline-flex;margin-top:13px}
+.caseTime{margin:17px 0 10px;flex-wrap:wrap}
+.caseTime button{margin-left:auto}
+.tradeform{margin-top:24px}
+.twoCol,.levels,.totals{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin:18px 0}
+.levels{grid-template-columns:repeat(3,1fr);margin-top:12px}
+.slot{min-width:0;display:grid;gap:8px}
+.slot button{padding:8px 3px;color:var(--slot);border:1px solid var(--slot);font-size:.89rem;font-weight:630;border-radius:9px}
+.slot button[aria-pressed=true]{background:var(--slot);color:white}
+.review{margin:22px 0;border-radius:13px;background:#f7f8fc;padding:20px}
+.review h3{margin-bottom:13px}
+.review .row{padding:6px 0;font-size:.94rem}
+.review .row span{text-align:right}
+.review a{margin-top:15px;display:inline-flex}
+.yes{color:#097b69}.no{color:#a44f1b}
+.search{padding:0 14px;color:#69768a}
+.search input{width:100%;border:none;outline:none;padding:0;min-height:44px;background:none}
+.search:focus-within{border-color:var(--purple)}
+.definitions,.entry{margin-top:20px}
+.entry{padding:20px 25px;margin-bottom:15px;overflow-wrap:anywhere;min-width:0}
+.entry p{white-space:pre-wrap;margin-bottom:16px}
+.entry .bare{flex-shrink:0}
+.bookmarks{margin:18px 0 25px;flex-wrap:wrap}
+.bookmarks .btn{color:var(--purple)}
+.definition{padding:24px 27px;border-bottom:1px solid var(--line)}
+.definition:last-child{border-bottom:none}
+dialog{border:0;color:var(--ink);border-radius:18px;box-shadow:0 20px 90px #18193222;max-width:min(94vw,535px);width:100%;max-height:88dvh;padding:0}
+dialog::backdrop{background:#11132a57;backdrop-filter:blur(3px)}
+body:has(dialog[open]){overflow:hidden}
+.dialogtitle{padding:18px 22px 15px 26px;position:sticky;top:0;background:white;border-bottom:1px solid var(--line);z-index:5}
+.inside{padding:21px 26px 25px}
+.inside .field,.inside p{margin-bottom:17px}
+.inside .timeline{padding:0}
+.inside textarea{resize:vertical;min-height:205px}
+.inside h3{margin-top:23px}
+.source{display:block;padding:7px 0}
+.progressrow{gap:10px;padding:9px 0;border-bottom:1px solid var(--line);font-size:.928rem}
+.progressrow:hover{color:var(--purple)}
+.progressrow span{white-space:nowrap}
+.totals{margin-top:0}
+.totals div{background:#f6f5fe;color:#5c6480;border-radius:10px;padding:13px;font-size:.875rem}
+.totals b{display:block;font-size:1.2rem;color:var(--purple)}
+#toast{position:fixed;z-index:50;bottom:22px;left:50%;transform:translate(-50%,15px);color:white;background:#24293e;padding:12px 20px;border-radius:11px;pointer-events:none;opacity:0;font-size:.94rem;transition:.18s;width:max-content;max-width:90vw}
+#toast.show{transform:translate(-50%,0);opacity:1}
+@media(max-width:1180px){
+ .wrap{width:94%}.head{gap:16px}nav{gap:22px}.controls{gap:12px}.logo{font-size:1.38rem}
+ .module{padding:25px}.learn{margin-top:24px}.lesson{font-size:.925rem;gap:10px}
+ .plot{height:305px}
+}
+@media(max-width:1050px){
+ nav{gap:20px}nav .icon{display:none}.learn{grid-template-columns:248px minmax(0,1fr);gap:16px}
+ .course,.progressLink{padding-inline:17px}.lesson{padding-inline:9px;font-size:.894rem;min-height:46px}
+ .items{padding:10px 8px}.keys{gap:21px}.module{padding:22px}.controls .sep{display:none}
+ h1{font-size:1.94rem}.chartbar{padding-inline:10px}.acts{gap:4px}
+}
+@media(max-width:870px){
+ .learn{display:block;margin-top:17px}.outline{position:static;margin-bottom:13px;border-radius:12px}
+ .lessons{display:none}.opened .lessons{display:block;border-top:1px solid var(--line)}.opened .course h2{display:none}
+ .mobilemenu{display:flex;width:100%;padding:14px 17px;font-size:.935rem}
+ .mobilemenu span{margin-left:auto;color:var(--muted)}
+ .mobilemenu .icon:first-child{color:var(--purple)}
+ .head{height:auto;display:grid;grid-template-columns:1fr auto;gap:9px;padding-top:14px}
+ .controls{grid-column:2;grid-row:1}
+ nav{grid-row:2;grid-column:1/-1;justify-content:space-between;gap:6px;height:44px}
+ nav .icon{display:block}
+ .module{padding:24px}.plot{height:325px}.pad{padding:22px}
+ .narrow{width:94%}.pagetitle{margin-top:24px}
+}
+@media(max-width:600px){
+ .wrap,.narrow{width:calc(100% - 26px)}
+ .head{padding-top:11px;gap:5px}.logo{font-size:1.25rem;gap:7px}.logo img{width:31px;height:31px}
+ nav{height:58px;gap:2px}nav a{font-size:.782rem;gap:4px;flex-direction:column;justify-content:center;min-width:48px;font-weight:560}
+ nav .icon{width:18px;height:18px}
+ .controls{gap:6px}.location{font-size:.805rem;gap:5px}.location .icon:first-child{display:none}
+ .settings{height:32px;width:32px}.settings .icon{width:17px}
+ .learn{margin-top:13px}.mobilemenu{padding:12px 15px}.card{border-radius:13px}
+ .module{padding:18px 15px}.modulehead{gap:3px;position:relative}.modulehead>div:first-child{width:100%}
+ .modulehead>.acts,.modulehead>.note{position:absolute;right:0;top:-6px}.module h1{margin-top:17px}
+ .meta,.meta span{font-size:.777rem}
+ .btn.note{min-height:32px;font-size:.8rem;padding:7px 9px}.acts{gap:1px}.acts .bare{width:32px;height:32px}
+ h1{font-size:1.78rem}h2{font-size:1.19rem}
+ .tabs{gap:0;justify-content:space-between;margin:10px 0 15px}
+ .tabs a{font-size:.88rem;gap:5px;padding-bottom:11px}.tabs .icon{width:16px}
+ .intro{font-size:1rem;line-height:1.53;margin-bottom:16px}
+ .chartbox:not(.fullscreen){margin-inline:-6px}.chartbar{font-size:.82rem;min-height:46px;padding:6px 8px}
+ .chartbar .row{gap:6px}.chartbar .sep{margin:0 1px}.pair svg{width:33px}.toggle{font-size:.8rem}.toggle i{width:29px;height:17px}.toggle i:after{width:11px;height:11px}
+ .toggle[aria-checked=true] i:after{left:15px}.sim{font-size:.72rem;padding:5px}.chartbar .bare{width:20px}
+ .plot{height:270px}.keys{display:block;margin:20px 0}.keys>div+div{margin-top:17px}.keys p{margin-top:5px}
+ .tip,.feedback,.risk{padding:12px}.btn{padding:10px 13px}.bottom{gap:12px;padding-top:19px;margin-top:21px}
+ footer{flex-direction:column;text-align:center;margin:21px 3px;gap:7px}
+ .filters,.overlap{flex-direction:column;align-items:stretch;gap:10px}
+ .market .row,.market .row span,.timeline>.row{font-size:.868rem}
+ .market .row{gap:4px;flex-wrap:wrap}
+ .scale{font-size:.75rem}.twoCol{grid-template-columns:1fr}
+ .pad,.entry,.definition{padding:17px}
+ .hist,.timeline{padding:12px 8px}.hrow{grid-template-columns:59px 1fr 40px;padding:6px 4px;gap:4px;font-size:.86rem}
+ .flow .hrow{grid-template-columns:55px 1fr 1fr 40px}.bid,.ask{padding:4px 8px}
+ .slot input{padding:8px 5px;width:100%;appearance:textfield}.slot input::-webkit-inner-spin-button{appearance:none}
+ .levels{gap:7px}.slot button{font-size:.82rem}.caseTime .text{margin-left:0}
+ .review{padding:12px}.review .row{font-size:.84rem}
+ .inside{padding:18px}.dialogtitle{padding:14px 14px 12px 18px}
+ .question{font-size:1.09rem}.finish{padding:20px 0}
+}
+@media(max-width:420px){
+ .sim{display:none}.tabs a{font-size:.83rem}
+ .location{font-size:.76rem}.location .icon:last-child{width:13px}
+ .chartbar .row{gap:5px}.market .row span{font-size:.81rem}
+ .progressrow{font-size:.84rem}.progressrow span{font-size:.8rem}
+}
+@media(max-width:360px){
+ .tabs a svg{display:none}.note span,.location b{display:none}
+ .logo{font-size:1.1rem}.location .icon:last-child{display:none}
+ .module{padding:16px 12px}.chartbar .row{gap:4px}
+}
+@media(max-height:760px){.outline{position:static}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+@media(min-width:871px){.outline{max-height:calc(100vh - 36px);overflow:auto;scrollbar-width:thin}.course{padding:19px 19px 16px}.course h2{font-size:1.12rem;margin-bottom:12px}.items{padding:9px;gap:2px}.lesson{min-height:41px;padding:8px 12px}.progressLink{min-height:48px}.head{gap:16px}nav{gap:clamp(12px,1.7vw,28px)}}
+@media(min-width:871px) and (max-width:1150px){nav svg,.location span,.location .icon{display:none}.controls{gap:4px}.head{width:96%}}
+.tapeInfo,.replay,.rounds,.shapeButtons,.rounds>div{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.tapeInfo{justify-content:space-between;padding:9px 14px;white-space:pre-wrap;font-size:.82rem;color:#475168;font-variant-numeric:tabular-nums;background:#fafbfe;border-top:1px solid var(--line)}
+.replay{padding:8px 11px;color:#515d78;font-size:.85rem;flex-wrap:nowrap}
+.replay input{flex:1;accent-color:var(--purple);width:60px;min-height:22px;padding:0}
+.replay button,.rounds button,.shapeButtons button,.answerPick{border:1px solid var(--line);border-radius:8px;padding:7px 10px;font-size:.88rem;font-weight:580;background:white}
+.replay button:hover,.rounds button:hover,.shapeButtons button:hover,.answerPick:hover{color:var(--purple);background:var(--wash)}
+.replay [data-action=prevBar] svg{transform:rotate(180deg)}
+.replay output{font-variant-numeric:tabular-nums}
+.rounds{justify-content:space-between;color:#58627b;font-size:.9rem}
+.rounds button.now,.shapeButtons button[aria-pressed=true],.answerPick.selected{color:var(--purple);background:var(--wash);border-color:#987eee}
+.passBtn{margin-top:12px}
+.deeper{margin:25px 0}.deeper>div{border-top:1px solid var(--line);display:flex;gap:13px;padding:18px 0 6px;margin-top:15px}
+.deeper i{font-size:.86rem;font-style:normal;font-weight:650;color:var(--purple);background:var(--wash);padding:3px 8px;align-self:flex-start;border-radius:6px}
+.deeper p,.self p,.shapeSplit p{margin-top:6px}
+.self{background:#f4f7fa;border-radius:12px;padding:15px 18px;margin:20px 0}
+.self summary{font-weight:600;cursor:pointer;color:#354460}
+.blocklinks{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.blocklinks a{display:grid;gap:4px;padding:12px;border:1px solid var(--line);border-radius:10px;font-size:.91rem}
+.blocklinks span{font-size:.84rem;color:#596580}.blocklinks a.active{border-color:#ae9cf2;background:#f6f3ff}
+.explore{padding:20px}.shapeButtons{padding-bottom:17px}
+.shapeSplit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:24px}
+.shapeSplit h3,.shapeSplit .btn,.explore>.secondary{margin-top:16px}.shapeAnswers{display:grid;gap:6px}.answerPick{text-align:left}
+.distribution>div{display:grid;grid-template-columns:57px 1fr 30px;align-items:center;gap:7px;font-variant-numeric:tabular-nums;font-size:.82rem;color:#536079;min-height:21px}.distribution i,.distribution em{display:block;height:15px;border-radius:0 4px 4px 0;background:#f3f5fa}.distribution em{background:#8870e9}.distribution small{text-align:right}
+.planGrid{display:grid;gap:16px;margin:20px 0}.planGrid select{width:100%;white-space:normal}.planGrid small{font-size:.88rem}.planGrid textarea{min-height:90px}.reason{margin:13px 0;border-top:1px solid #d8dfec;padding-top:8px}.reason p{margin-top:2px}.labTop{flex-wrap:wrap}#csvMessage{margin:10px 0 20px}.review .text{justify-content:flex-start;margin:14px 0}
+.chartbox.fullscreen .stage{min-height:100px}.letters i{min-width:0}.letters{gap:2px}
+@media(max-width:700px){.shapeSplit,.blocklinks{grid-template-columns:1fr}.explore{padding:12px}.replay{gap:4px;padding:7px}.replay button{font-size:.77rem;padding:6px}.replay output{font-size:.74rem}.replay input{min-width:20px;width:30px}.tapeInfo{font-size:.76rem;padding:8px;gap:4px}.rounds>div{gap:4px}.rounds button{padding:6px 8px}.hrow{grid-template-columns:63px minmax(0,1fr) 39px}.flow .hrow{grid-template-columns:61px 1fr 1fr 40px}.letters i{font-size:.74rem}.progressrow span{font-size:.75rem}.labTop h2{font-size:1rem}}
+@media(max-width:460px){nav a{font-size:.68rem;min-width:0}.gold{width:20px}.chartbar .row{gap:4px}.tf{font-size:.77rem}.toggle span{font-size:.72rem}.replay button{padding:5px}.chartbar .sep{display:none}}
+
+.totals{grid-template-columns:repeat(3,1fr)}
+
+.goldStudy{container-type:inline-size;max-width:1120px;margin:auto}
+.goldStudy .shapeIntro{margin:6px 0 16px}
+.testButtons,.testHead,.testCaption,.mapLegend{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.testButtons button{border:1px solid #dce0eb;border-radius:8px;padding:8px 12px;color:#49556c;font-size:.89rem;line-height:1.35;background:white;font-weight:550}
+.testButtons button:hover{background:#f5f3ff}
+.testButtons button[aria-pressed=true]{color:#5631c7;background:#f0ecff;border-color:#997eef;font-weight:630}
+.testButtons.scenarios{padding:0 0 17px}
+.testGrid{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);align-items:center;gap:22px}
+.testGrid>*{min-width:0}
+.nodeMap{display:grid;gap:1px;letter-spacing:0}
+.nodeHead,.nodeRow{display:grid;grid-template-columns:59px minmax(30px,1fr) 33px 78px;align-items:center;gap:5px;min-height:22px;font-size:.81rem;color:#45516a;font-variant-numeric:tabular-nums;padding:2px 4px;line-height:1.2}
+.nodeHead{color:#63728a;font-size:.76rem;border-bottom:1px solid var(--line);padding-bottom:6px}
+.nodeRow i,.nodeRow em{display:block;background:#ecf0f5;height:13px;border-radius:0 3px 3px 0}
+.nodeRow em{background:#a1afd0}
+.nodeRow b{font-size:.75rem;color:#6147ad;overflow-wrap:anywhere}
+.nodeRow>span:nth-child(3){text-align:right}
+.nodeRow.inValue{background:#f4f1ff}
+.nodeRow.inValue em{background:#9278e8}
+.nodeRow.peakRow em{background:#6644e9}
+.nodeRow.focusRow{background:#fff2d8;box-shadow:inset 3px 0 #d3952b}
+.nodeRow.focusRow b{color:#80510e}
+.nodeRow.focusRow em{background:#d3952b}
+.mapLegend{gap:12px;color:#535f76;font-size:.78rem;margin-top:9px}
+.mapLegend span:before{content:"";display:inline-block;width:10px;height:10px;background:#9278e8;border-radius:2px;margin-right:5px}
+.mapLegend span+span:before{background:#d3952b}
+.testCopy p{margin:5px 0 12px;line-height:1.55}
+.testCopy .secondary{font-size:.82rem;margin-bottom:0}
+.binButton{margin-top:14px}
+.testGuide,.edgeIntro{border-top:1px solid var(--line);padding-top:20px;margin-top:21px}
+.testHead,.testCaption{justify-content:space-between;margin-bottom:14px}
+.testHead h3{font-size:1.22rem}
+.testDiagram{border-radius:12px;background:#f8fafc;border:1px solid #e4e8f0;overflow:hidden}
+.testDiagram svg{width:100%;height:auto;font-size:14px;font-variant-numeric:tabular-nums}
+.testCaption{padding:10px 12px 7px;margin:0;font-size:.82rem;color:#5a657c}
+.testResult{margin-top:14px;padding:13px 15px;color:#11604f;background:#e9f9f4;border-radius:9px}
+.testResult.noHold{color:#93363b;background:#fff2f1}
+.nextArea,.edgeIntro p,.edgeIntro a{margin-top:12px}
+.goldStudy .self{margin:17px 0 0}
+.edgeTable{display:grid;grid-template-columns:auto 1fr 1fr;gap:1px;margin:15px 0;background:#e4e7ef;border:1px solid #e4e7ef;border-radius:9px;overflow:hidden;font-size:.91rem}
+.edgeTable>*{background:white;padding:11px;color:#444e63}
+.edgeTable b{background:#f6f5fc;color:#4b3d7f}
+@container(max-width:650px){.testGrid{grid-template-columns:1fr;gap:17px}.testDiagram{max-width:460px;width:100%;margin:auto}.testGuide{margin-top:15px}}
+@media(max-width:700px){.testGrid{grid-template-columns:1fr;gap:14px}.edgeTable{font-size:.8rem}.edgeTable>*{padding:8px 5px}.testButtons button{font-size:.84rem;padding:7px 9px}.nodeHead,.nodeRow{grid-template-columns:55px minmax(22px,1fr) 30px 70px;gap:4px;font-size:.78rem}.testHead h3{font-size:1.08rem}}
+
+</style>
+</head>
+<body>
+<header id="top"></header>
+<main id="app"></main>
+<dialog id="modal"></dialog>
+<div id="toast" role="status"></div>
+<script>
+const lessons = [
+{
+ name:"Liquidity",icon:"waves",min:6,
+ intro:"Liquidity is how easily you can buy or sell without moving the price much. In ICT, traders look for areas where stop orders may cluster, like above equal highs or below equal lows.",
+ keys:[["Buy-side liquidity","Buy stops may sit above matching highs. A trader who sold earlier might buy back here to limit a loss."],["Sell-side liquidity","Sell stops may sit below matching lows. A trader who bought earlier might sell here to limit a loss."]],
+
+ tip:"Start with the candle body. It connects the open and close. A green candle closed higher, a red one closed lower. The thin lines, or wicks, show the highest and lowest prices reached.",
+
+
+
+ quiz:[
+ ["Where might buy stops cluster?",["Below equal lows","Above equal highs","Only at the daily open"],1,"Closing a short position requires buying. Some traders place those buy stops above a visible high."],
+ ["Price dips below yesterday’s low and closes back above it. What was swept?",["Sell-side liquidity","Buy-side liquidity","Neither, because the candle closed inside"],0,"The low is the sell side. The close back above it gives us a sweep in this course."],
+ ["What can a wick through a high tell you for certain?",["A bank sold there","Price must reverse","Price traded above the high"],2,"Candles show prices. The identity and intent of traders remain unknown."]]
+},
+{
+ name:"Break of Structure",abbr:"BOS",icon:"up",min:5,
+ intro:"A break of structure (BOS) happens when price closes beyond a meaningful swing in the direction of the trend. It’s a way to describe a trend continuing.",
+ keys:[["Find the trend","Look for higher highs and higher lows in an uptrend. In a downtrend, both get lower."],["Check the close","In this course a wick alone doesn’t count. Wait for a candle to close beyond the previous swing."]],
+
+ tip:"Use one timeframe at a time. A five-minute break can be a small movement inside an hourly range.",
+
+
+ quiz:[
+ ["Which sequence suggests an uptrend?",["Equal highs and lower lows","Lower highs and lower lows","Higher highs and higher lows"],2,"Both peaks and pullbacks are moving up."],
+ ["In a downtrend, which close is a bearish BOS?",["Below the previous swing low","Above the last lower high","Inside the last candle"],0,"A new closing low breaks structure in the same direction as the downtrend."],
+ ["A wick crosses the high but the close stays below. Is that a BOS here?",["Yes, any touch counts","No, wait for a close above","Only if the candle is green"],1,"We use a closing rule to make the exercise consistent. Other traders may define breaks differently."]]
+},
+{
+ name:"Change of Character",abbr:"CHoCH",icon:"shift",min:6,
+ intro:"A change of character (CHoCH) is the first break against an established trend. It warns that the pattern may be changing. A reversal still needs more evidence.",
+ keys:[["Mark the key swing","In an uptrend, find the last higher low that led to a new high. In a downtrend, find the last lower high that led to a new low."],["Look against the trend","A close below that higher low warns of weakness. A close above a lower high warns of strength."]],
+
+ tip:"BOS continues the existing direction. CHoCH challenges it. First decide which direction you were following.",
+
+
+ quiz:[
+ ["What makes CHoCH different from BOS?",["It challenges the prior trend","It only occurs in London","It needs a volume spike"],0,"A BOS is a continuation break. CHoCH is the first meaningful break against the trend."],
+ ["In a downtrend, what is an early bullish change?",["A lower low","A close above the last key lower high","A wick under a low"],1,"Price has broken the pattern of lower highs."],
+ ["What comes after a CHoCH?",["A guaranteed reversal","A guaranteed return to the open","Several outcomes are possible"],2,"Price may reverse, move sideways or resume the earlier trend."]]
+},
+{
+ name:"Fair Value Gap",abbr:"FVG",icon:"gap",min:6,
+ intro:"A fair value gap (FVG) is a three-candle pattern. After a fast move, the wicks of the first and third candles leave a space between them.",
+ keys:[["Bullish gap","The third low is above the first high. Mark the space between those prices."],["Bearish gap","The third high is below the first low. Reverse the same test for a move down."]],
+
+ tip:"Use wick tips to draw the edges. A return into a gap is possible, but plenty of gaps stay open or get crossed completely.",
+
+
+ quiz:[
+ ["What do you compare for a bullish FVG?",["The first and second opens","The first high and third low","The first and third bodies only"],1,"A bullish FVG requires the third low to be above the first high."],
+ ["Candle 1 has a low of 105. Candle 3 has a high of 102 after a drop. Where is the gap?",["Below 102","Above 105","From 102 to 105"],2,"These two wick tips define the bearish gap."],
+ ["Does a gap have to fill?",["No","Yes, on the next candle","Yes, before the session ends"],0,"This is a description of past price movement. It gives no deadline or guarantee."]]
+},
+{
+ name:"Order Flow",icon:"flow",min:7,
+ intro:"Order flow looks at executed trades. A buyer who accepts the asking price acts immediately. A seller who accepts the bid does the same on the other side.",
+ keys:[["Read a footprint","Each row shows one price. The bid column counts volume sold into bids. The ask column counts volume bought at the ask."],["Calculate delta","Subtract bid volume from ask volume. A positive result means more volume traded at the ask."]],
+
+ tip:"Large positive delta can occur without a rally when resting sell orders absorb buying. This footprint uses simulated trades. A spot FX feed only shows part of the market.",
+
+
+ quiz:[
+ ["Which side does an aggressive buyer usually trade at?",["The ask","The bid","The midpoint only"],0,"The buyer takes an existing offer at the ask."],
+ ["Bid volume is 95 and ask volume is 55. What is delta?",["+40","+150","−40"],2,"55 minus 95 is −40. More volume traded at the bid."],
+ ["What can explain strong buying with little upward movement?",["There are no sellers","Resting sell orders are absorbing the buying","Price must rise next"],1,"Available sell orders can meet incoming buyers without much price movement."]]
+},
+{
+ name:"Volume Profile",icon:"profile",min:7,
+ intro:"A volume profile turns volume sideways. Each bar shows how much traded at a price over the period you chose. A longer bar means more volume.",
+ keys:[["Point of control (POC)","The longest bar marks the price row with the most volume in this profile."],["Value area (VA)","The highlighted rows contain about 70% of the volume. VAH is the highest included row and VAL is the lowest."]],
+
+ tip:"Check your data source. Some forex charts use tick volume, a count of price updates, instead of the number of units traded.",
+
+
+ quiz:[
+ ["What does a volume profile group trades by?",["Time of day only","Price level","Candle colour only"],1,"Each horizontal row represents a price or a small price range."],
+ ["What does VAH mean?",["The highest row in the value area","The session high","The row with the most volume"],0,"VAH and VAL mark the upper and lower edges of the selected value area."],
+ ["What can move the POC on the same market?",["A different chart background","A different label colour","Changing the period measured"],2,"Including a different set of trades can change which price saw the most volume."]]
+},
+{
+ name:"Time Price Opportunity",abbr:"TPO",icon:"grid",min:6,
+ intro:"Time Price Opportunity (TPO) shows how many time blocks visited each price. Each letter stands for one block, often 30 minutes.",
+ keys:[["Read the letters","A is the first half hour, B the next, and so on. A price gets one letter per block, even if it trades there many times."],["Find the busiest row","The most letters mark the TPO point of control. A single letter means just one block visited that row."]],
+
+ tip:"Six half-hour letters do not prove price spent three full hours at that level. Price could have touched it briefly in each block.",
+
+
+ quiz:[
+ ["What does each letter represent?",["A buyer","A contract","A time block"],2,"A letter shows that the price traded in that period."],
+ ["Price visits 100 five times within block A. How many A letters appear at 100?",["One","Five","Zero"],0,"Each time block can appear only once at a given price."],
+ ["Can the TPO and volume POCs be at different prices?",["Only on weekends","Yes, they measure different things","No, they are identical"],1,"Large transactions may happen during a small number of time blocks."]]
+},
+{
+ name:"Candle Range Theory",abbr:"CRT",icon:"candle",min:5,
+ intro:"Candle Range Theory (CRT) uses a completed candle’s high and low as a range. Watch for the next candle to cross one edge and close back inside.",
+ keys:[["Set the range","Mark the first candle’s entire high and low, including its wicks. Use a finished candle."],["Check the reclaim","After a sweep below the low, look for a close back above it. Reverse the rule for a sweep above the high."]],
+
+ tip:"The next candle can fail to reach either landmark. A close outside the range does not qualify for our reclaim exercise.",
+
+
+ quiz:[
+ ["What sets the reference range?",["The open only","The complete candle high and low","The body without wicks"],1,"Use the full range of a finished candle."],
+ ["The range is 90 to 100. Which candle reclaims the low?",["Low 88, close 93","Low 88, close 89","Low 92, close 96"],0,"Only the first one moved below 90 and finished back inside."],
+ ["What does the opposite edge represent?",["A guaranteed price","The required stop price","A possible reference level"],2,"The pattern can fail. The opposite edge is only a level to observe."]]
+},
+{
+ name:"Trading Sessions",icon:"globe",min:6,
+ intro:"Asia, London and New York are broad forex trading windows. Convert each city’s local hours to your Australian time before comparing charts or planning practice.",
+ keys:[["Check the date","Australia, the UK and the US change their clocks on different dates. Tokyo stays on the same offset throughout the year."],["Allow for midnight","A window can finish on the next Australian day. Look for +1 day. When two bars run together, the sessions overlap."]],
+
+ tip:"These are common study windows. A broker’s dealing hours, exchange openings and narrower ICT windows can differ. Holidays can also affect trading.",
+
+
+ quiz:[
+ ["Why can the London open change by two hours in Melbourne between January and July?",["Market prices moved","The sessions change length","The cities change clocks in opposite seasons"],2,"London moves ahead as Melbourne moves back. The changes occur on different dates."],
+ ["What does +1 day mean here?",["The next Australian calendar date","An extra hour","A public holiday"],0,"The window has crossed midnight relative to the selected market date."],
+ ["Which pair overlaps during the New York morning?",["Tokyo and New York","London and New York","Neither window is open"],1,"London is still in its afternoon when New York begins its business day."]]
+}
+];
+lessons[8].read="For Melbourne, London’s 08:00 becomes 19:00 in January and 17:00 in July. New York’s 08:00 becomes midnight the following day in January and 22:00 in July. Compare the dates in Sessions using your own city."
+const sources = [
+ ["Gold pricing · LBMA","https://www.lbma.org.uk/publications/the-otc-guide/the-price"],
+ ["Order and breaker blocks · Equiti","https://www.equiti.com/jo-en/news/trading-ideas/order-block-vs-breaker-block-vs-mitigation-block-explained/"],
+ ["Rejection blocks · Equiti","https://www.equiti.com/sc-en/news/trading-ideas/ict-rejection-block-how-to-identify-and-trade/"],
+ ["Value edges, acceptance and retests · UNFLD","https://www.unfldtrading.com/demo/education/volume-profile-setups"],
+ ["Four common profile shapes · NinjaTrader","https://ninjatrader.com/futures/blogs/trade-futures-understanding-the-4-common-volume-profile-shapes/"],
+ ["ICT terminology and chart patterns","https://fxopen.com/blog/en/what-are-the-inner-circle-trading-concepts/"],
+ ["Bid and ask volume • Sierra Chart","https://www.sierrachart.com/index.php?page=doc/NumbersBars.php"],
+ ["Volume profile • TradingView","https://www.tradingview.com/support/solutions/43000502040-volume-profile-indicators-basic-concepts/"],
+ ["TPO charts • TradingView","https://www.tradingview.com/support/solutions/43000725590-time-price-opportunity-charts-explained/"],
+ ["Candle range examples • Equiti","https://www.equiti.com/uae-en/news/trading-ideas/candle-range-theory-crt-trading-strategy/"],
+ ["Forex session conventions","https://forexmechanics.com/trading-hours/"],
+ ["Forex risks • ASIC Moneysmart","https://moneysmart.gov.au/complex-investment-products/forex-trading"]];
+
+const two=n=>String(n).padStart(2,'0')
+const mins=n=>two(Math.floor((n+1440)%1440/60))+':'+two((n+1440)%60)
+const snap=(n,min,max)=>Math.max(min,Math.min(n,max))
+const fmtDay=(d,z)=>new Intl.DateTimeFormat('en-CA',{timeZone:z,year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(d).filter(i=>i.type!='literal').reduce((a,x)=>({...a,[x.type]:x.value}),{})
+function dayString(d,z){let f=fmtDay(d,z);return [f.year,f.month,f.day].join('-')}
+function clock(d,z){return new Intl.DateTimeFormat('en-GB',{timeZone:z,hourCycle:'h23',hour:'2-digit',minute:'2-digit'}).format(d)}
+const dateText=d=>new Intl.DateTimeFormat('en-AU',{weekday:'short',day:'numeric',month:'short',year:'numeric',timeZone:'UTC'}).format(new Date(d+'T12:00Z'))
+const markets=[['Asia','Asia/Tokyo',9],['London','Europe/London',8],['New York','America/New_York',8]]
+function atHour(d,z,h){
+ const base=Date.parse(d+'T00:00:00Z')+3600000*h
+ let m=base
+ for(let j=0;j<3;j++)m+=base-Date.parse(dayString(m,z)+'T'+clock(m,z)+':00Z')
+ return m
+}
+function marketTimes(d){
+ return markets.map(([name,z,h])=>[name,atHour(d,z,h),atHour(d,z,h+9)])
+}
+function localTime(ms,d){const z=zone();return clock(ms,z)+(dayString(ms,z)>d?' <small>+1 day</small>':'')}
+function timeDiagram(d,exercise=false,full=false){
+ const times=marketTimes(d), z=zone(), origin=times[0][1]-3600000, width=25*3600000
+ const weekend=[0,6].includes(new Date(d+'T12:00Z').getUTCDay())
+ return `<div class="timeline ${exercise?'interactive':''}">
+ <div class="row between"><b>${dateText(d)}</b><span class="muted">${city()} time</span></div>
+ <div class="scale">${[0,5,10,15,20,25].map(n=>`<span>${clock(origin+n*3600000,z)}</span>`).join('')}</div>
+ ${times.map(([name,a,b],i)=>`<${exercise?'button':'div'} class="market m${i} ${exercise?pickCls(i):''}" ${exercise?'data-pick="'+i+'"':''}><div class="row between"><strong>${name}${i===0?' (Tokyo)':''}</strong><span>${localTime(a,d)} – ${localTime(b,d)}</span></div><div class="rail"><div style="left:${(a-origin)*100/width}%;width:${(b-a)*100/width}%"></div></div></${exercise?'button':'div'}>`).join('')}
+ ${full?`<div class="overlap"><b>London & New York overlap</b><span>${localTime(times[2][1],d)} – ${localTime(times[1][2],d)}</span></div>`:''}
+ <p class="secondary">${weekend?'Weekend · Typical weekday hours shown for comparison. ':''}Times follow daylight saving. +1 day means the next day in ${city()}.</p></div>`
+}
+
+
+const px=p=>(Number(p)/100).toFixed(2),ticks=p=>Math.round(Number(p)*100)
+const seedRandom=seed=>()=>{seed=(Math.imul(1664525,seed)+1013904223)>>>0;return seed/4294967296}
+const isTape=id=>[0,1,2,3,7,9,10,11].includes(id)
+const usd=p=>'$'+px(p),range=(a,b)=>[Math.min(a,b),Math.max(a,b)].map(px).join('–')
+function pathBars(seed,n,anchors,rough=48){
+ const r=seedRandom(seed),z=()=>r()+r()+r()+r()-2,bars=[]
+ const points=Object.entries(anchors).map(([k,v])=>[+k,v]).sort((a,b)=>a[0]-b[0])
+ let c=anchors[0],v=.88,j=1
+ for(let i=0;i<n;i++){
+  let [end,goal]=points[j]||[n,c],remain=end-i+1
+  let o=i===0?c-Math.round(z()*rough):c
+  if(i%6===0)v=.42+r()*1.02
+  const vol=rough*v*(r()<.08?1.7:1)
+  let hi=o,lo=o,walk=o
+  const noise=Array.from({length:12},()=>z()*vol*.39),run=noise.reduce((a,b)=>a+b,0)
+  c=i===0?anchors[0]:remain<=1?goal:Math.round(o+(goal-o)/remain+run*Math.sqrt((remain-1)/remain))
+  let drift=(c-o-run)/noise.length
+  for(const part of noise){walk+=drift+part;hi=Math.max(walk,hi);lo=Math.min(walk,lo)}
+  let h=Math.round(hi+vol*r()*.28),l=Math.round(lo-vol*r()*.32)
+  bars.push({o,c,h:Math.max(c,o,h),l:Math.min(c,o,l)})
+  if(i===end)j++
+ }
+ return bars
+}
+function tape(id,k,salt=0){
+ const seed=19237+8329*salt+id*9127+k*1397,r=seedRandom(seed)
+ const sign=([2,10,11].includes(id)?-1:1)*([1,3].includes(k)?-1:1)
+ const up=sign>0,dir=up?'above':'below',back=up?'below':'above',edge=up?'high':'low',opp=up?'low':'high'
+ const base=[332763,342158,381277,401623][k]+id*647+salt*1389+Math.floor(r()*126),scale=(id===7?2.6:1)*[1,.87,1.26,1.14][k]
+ const P=u=>base+sign*Math.round(u*scale),F=u=>px(P(u)),Z=(a,b)=>range(P(a),P(b))
+ const n=[73,65,81,69][k], t=[47,34,58,42][k]+Math.floor(6*r())-3
+ const interval=id===7?60:5,baseTime=[390,680,510,810][k]+5*(id%6)
+ const at=i=>id===7?'#'+(i+1):mins(baseTime+i*interval)
+ let a={},pins={},bounds=[],guides=[],zones=[],marks=[],read='',task='',hint='',why='',fail=false,reference=0,check=t
+ const pin=(i,h,l)=>pins[i]={h,l},band=(start,end,lo,hi)=>bounds.push({start,end,lo,hi})
+ const line=(i,p,title,known=i+1)=>guides.push({i,p:P(p),title,known})
+ const zone=(i,p,q,title,known)=>zones.push({i,lo:Math.min(P(p),P(q)),hi:Math.max(P(p),P(q)),title,known})
+ const mark=(i,p,title,known=i)=>marks.push({i,p:P(p),title,known})
+ const set=(...args)=>{for(let j=0;j<args.length;j+=2)a[args[j]]=args[j+1]}
+ const tail=(u,v,w)=>set(t+4,u,t+10,v,n-1,w)
+ const d=t-12-Math.floor(6*r()),e=Math.max(4,d-12-Math.floor(6*r())),jitter=()=>Math.round(110*r()-55)
+ set(0,-295+jitter(),Math.floor(e/2),-85+jitter(),e,-238+jitter(),d,-52,t-8,-175+jitter())
+ if(id===0||id===11){
+  const rb=id===11, wick=rb?254:102, finish=rb?-133:-38
+  fail=k===3&&id===0||k===2&&rb
+  set(e-2,-112,e,-39,e+2,-114,e+5,-263+jitter(),d-1,-55,d,-42,d+2,-124,d+5,-245+jitter(),t-4,-125,t-2,-39,t-1,-62,t,fail?67:finish,t+1,fail?109:-182,t+2,fail?65:-229)
+  band(0,t-1,-510,-14);pin(e,0);pin(d,-6);pin(t,wick,fail?-95:finish-24)
+  tail(fail?176:-320,k===1?-86:-203,k===2?59:fail?160:-275+jitter())
+  line(e,0,'Prior '+edge,e+2)
+  if(!rb)mark(d,-6,'Retest',d+2)
+  read=rb?`At ${at(t)} gold sweeps the low at ${F(0)}, reaches ${F(wick)} and closes at ${F(finish)}. Its open was ${F(-62)}. The lower body edge bounds the lower wick, giving a rejection zone of ${Z(-62,wick)}. The next candle closes further above the body.`:
+  `Two peaks sit at ${F(0)} and ${F(-6)}. Use the outer price, ${F(0)}, as the test. At ${at(t)} the high reaches ${F(wick)}, but the close is ${F(finish)}. The wick shows the excursion and the close confirms the return. Pause there before inspecting the next bar.`
+  task=rb?`Find the first candle that sweeps ${dir} ${F(0)}, closes back ${back} it and leaves a rejection wick at least as long as its body. The next close must extend past the body in the rejection direction.`:
+  `Which candle first trades ${dir} the prior ${edge} of ${F(0)} and closes back ${back} it on the same bar? Evaluate the first excursion only.`
+  hint=rb?'Compare the wick with the body, then check the next close. A long wick alone is insufficient.':'Compare the first crossing wick with the close of that candle. A later return cannot rescue a failed test.'
+  why=fail?`The first break closes at ${F(67)}, still ${dir} ${F(0)}. That fails the reclaim rule even if a later bar comes back.`:
+   `At ${at(t)} the ${edge} reaches ${F(wick)} and the close is ${F(finish)}. ${rb?'The wick spans '+Z(-62,wick)+'. The next close at '+F(-182)+' confirms the rejection.':'The body ends back '+back+' '+F(0)+'.'}`
+  if(rb&&!fail)zone(t,-62,wick,'Wick zone',t+1)
+  mark(t,wick,fail?'Outside close':rb?'Rejection':'Sweep',rb?t+1:t)
+  reference=e;check=rb?t+1:t
+ }else if(id===1||id===2){
+  const cont=id===1
+  fail=cont?k===2:k===3
+  if(cont){
+   set(0,-596,e-3,-436,e,-245,e+4,-389,d-5,-187,d-1,-96,d,-52,d+2,-132,d+5,-211,t-5,-80,t-4,-51)
+   band(0,e+3,-695,-225);pin(e,-212);band(e+4,d-1,-454,-23);pin(d,0);band(d+1,t-1,-258,-8)
+  }else{
+   set(0,250,e-3,-78,e,-165,e+4,89,d-5,-122,d-3,-100,d-1,-54,d,-38,d+2,-146,d+6,-342,t-5,-132,t-4,-57)
+   band(e,e+1,-190,-57);pin(e,-115,-197);band(e+2,d-5,-184,156);pin(e+4,163)
+   band(d-4,d-1,-190,-18);pin(d,0);band(d+1,t-1,-404,-14);pin(d+6,undefined,-422)
+   line(d+6,-422,up?'Lower low':'Higher high',d+8)
+  }
+  set(t-3,-34,t-2,-82,t-1,-51,t,fail?-13:69,t+1,fail?-61:82)
+  pin(t-3,27);pin(t,fail?45:97,-77)
+  tail(fail?-158:161,fail?-65:21,k===1?-132:fail?-177:202)
+  if(fail)band(t,n-1,-440,-6)
+  line(d,0,cont?'Swing '+edge:up?'Lower high':'Higher low',d+2)
+  const label=cont?'BOS':'CHoCH'
+  task=`After the ${cont?'swing':'protected'} ${edge} at ${at(d)} (${F(0)}), find the first candle that confirms a ${up?'bullish':'bearish'} ${label} with a close ${dir} that level.`
+  hint='The tip of a wick can cross before a body closes through. Compare the exact closes via the candle selector.'
+  read=`The ${cont?'higher lows support an upward trend':'higher low at '+at(d)+' led to a new high at '+F(-422)}. Mark ${F(0)}. The wick at ${at(t-3)} crosses it but the close of ${F(-34)} stays inside. At ${at(t)} gold closes at ${F(69)}, ${dir} the level. This is a ${label} because the break goes ${cont?'with':'against'} the established move.`
+  why=fail?`Wicks cross ${F(0)}, including the one at ${at(t-3)}, but no later candle closes ${dir} it. There is no confirmed ${label}.`:
+   `The ${at(t-3)} wick reaches ${F(27)} and finishes at ${F(-34)}. The ${at(t)} close at ${F(69)} is the first qualifying break.`
+  mark(t-3,27,'Wick only');mark(t,fail?45:69,fail?'No close':label);reference=d
+
+ }else if(id===3){
+  fail=k===3
+  set(d,-87,d+3,-224,t-6,-98,t-4,-127,t-3,-80,t-2,-44,t-1,201,t,fail?45:164,t+1,fail?-23:219)
+  pin(t-2,0,-102);pin(t-1,226,-70);pin(t,217,fail?-9:119)
+  tail(277,k===2?-61:67,135+jitter())
+  const lo=fail?-9:119
+  task=`A fast ${up?'rise':'drop'} occurs at ${at(t-1)}. Select the candle that completes a ${up?'bullish':'bearish'} FVG with this move as candle 2. Check the outer wicks first.`
+  hint=`Compare candle 1’s ${edge} with candle 3’s ${opp}. The outer wicks must leave positive space.`
+  read=`The first high is ${F(0)}. Two candles later the low is ${F(119)}, leaving ${usd(Math.abs(P(119)-P(0)))} per ounce between them. The midpoint is ${px((P(119)+P(0))/2)}. The middle candle traded across that band. Wait until the third closes to draw it.`
+  why=`At ${at(t-2)} the ${edge} is ${F(0)} and at ${at(t)} the ${opp} is ${F(lo)}. ${fail?'The wicks overlap, so there is no gap.':'The third candle completes the gap at '+Z(0,119)+'.'}`
+  if(!fail)zone(t-2,0,119,'FVG',t)
+  for(let j=-2;j<=0;j++)mark(t+j,j===0?lo:j===-1?226:0,String(j+3),t)
+  reference=t-2
+ }else if(id===7){
+  fail=k===2
+  set(d,-234,t-7,62,t-4,-116,t-2,-231,t-1,-58,t,fail?42:-168,t+1,fail?96:-230)
+  pin(t-1,0,-278);pin(t,99,fail?-76:-201);tail(-218,-132,k===1?45:-361)
+  line(t-1,0,'Range '+edge,t-1);line(t-1,-278,'Range '+opp,t-1)
+  task=`Use candle #${t} as the completed 1-hour range. Select the immediate next bar only if it sweeps the ${edge} and closes strictly inside. Numbers count bars from the left.`
+  hint='The close must be between the two wick tips. Ignore all later attempts. Use the dropdown for exact bar numbers.'
+  read=`Candle #${t} spans ${Z(-278,0)}. Candle #${t+1} trades above that high to ${F(99)} and closes at ${F(-168)}. That qualifies as an upper sweep. The midpoint, ${px((P(0)+P(-278))/2)}, has already been crossed by the close. The far edge remains only a reference.`
+  why=`The range is ${Z(-278,0)}. Candle #${t+1} reaches ${F(99)} and closes at ${F(fail?42:-168)}, ${fail?'outside the range. No reclaim.':'inside the range. That completes the test.'}`
+  mark(t,99,fail?'Outside':'Reclaim');reference=t-1
+ }else if(id===9){
+  fail=k===2
+  set(e,-216,d-2,-63,d,-36,d+3,-129,t-5,-162,t-3,-144,t-2,-109,t-1,-79,t,-148,t+1,-17,t+2,fail?-11:114,t+3,fail?-43:159)
+  band(e,d-1,-430,-32);pin(d,0);band(d+1,t-1,-259,-25)
+  pin(t,-58,-169);pin(t+1,-6,-151);pin(t+2,fail?51:148,fail?-58:-36)
+  tail(fail?-120:198,-87,fail?-209:k===1?-222:147)
+  if(fail)band(t+3,n-1,-413,-7)
+  line(d,0,'Swing '+edge,d+2)
+  if(!fail)zone(t,-169,-58,'Order block',t+2)
+  mark(t+2,fail?51:114,fail?'Wick only':'Break')
+  task=`Find the last ${up?'down':'up'} candle just before the drive that first closes ${dir} the ${at(d)} swing at ${F(0)}. Select the origin of the order block, if confirmed.`
+  hint='Find the first qualifying close. Trace the consecutive drive back to the last opposite-colour candle. The breakout bar is not the origin.'
+  read=`Gold stalls under ${F(0)}. The red bar at ${at(t)} opens at ${F(-79)} and closes at ${F(-148)}. Two green bars follow and the second closes above the swing at ${F(114)}. Only then can we mark the original candle’s full range, ${Z(-169,-58)}. A later return tests that zone.`
+  why=fail?`The wick reaches ${F(51)}, but the body ends at ${F(-11)}. No close breaks ${F(0)}, so no order block meets the stated rule.`:`The close at ${at(t+2)} breaks ${F(0)}. Step back through the drive to ${at(t)}, the last ${up?'red':'green'} bar. Its full range is ${Z(-169,-58)}.`
+  reference=d;check=t+2
+ }else{
+  fail=k===3
+  set(0,278,e,187,d-6,99,d-3,-72,d-2,-43,d-1,-92,d,-23,d+1,-157,d+2,-241,d+5,-312,t-6,-215,t-4,-278,t-2,-118,t-1,-105,t,fail?-24:113,t+1,fail?-67:149)
+  pin(d,0,-113);pin(d+1,-14,-172);pin(d+5,undefined,-354);band(d+1,t-1,-379,-9)
+  pin(t,fail?54:142,-141);tail(fail?-194:57,fail?-66:102,fail?-192:203)
+  if(!fail){set(t+4,32,t+5,-31,t+6,64);band(t+1,t+4,6,260);pin(t+5,58,-69);pin(t+6,82,-48)}
+  if(fail)band(t+1,n-1,-321,-8)
+  zone(d,-113,0,'Old block',d+2);mark(t,fail?54:113,fail?'Wick only':'Failure')
+  if(!fail)mark(t+5,-69,'Retest')
+  task=`The old ${up?'bearish':'bullish'} order block spans ${Z(-113,0)}. Select the first close through its far edge at ${F(0)} after ${at(d)}. This would turn it into a possible ${up?'bullish':'bearish'} breaker.`
+  hint='A touch inside the old zone is a retest. Its failure needs a body to close beyond the far boundary. The return comes later.'
+  read=`The down candle at ${at(d)} precedes a push to a new high. It defines a bullish block from ${Z(-113,0)}. Gold later closes below its floor at ${F(113)}. The first return from underneath reaches ${F(-69)}. A move lower after that retest supports the bearish breaker interpretation.`
+  why=fail?`The wick reaches ${F(54)}, but the close at ${F(-24)} is inside the old block. No later close clears the far edge.`:`The first failure is ${at(t)} at ${F(113)}. The return at ${at(t+5)} is a separate test of the same prices from the other side.`
+  reference=d
+ }
+ let raw=pathBars(seed+23,n,a,55)
+ for(let b of bounds)for(let i=b.start;i<=b.end;i++){
+  const bar=raw[i],cap=x=>Math.min(b.hi,Math.max(b.lo,x))
+  if(bar.c>b.hi||bar.c<b.lo)bar.c=cap(cap(bar.c)+(bar.c>b.hi?-1:1)*Math.round(r()*34))
+  bar.h=Math.min(b.hi+Math.round(r()*7),bar.h);bar.l=Math.max(b.lo-Math.round(r()*7),bar.l)
+ }
+ const data=raw.map((b,i)=>{
+  let o=i?raw[i-1].c:b.o,c=b.c,h=Math.max(o,c,pins[i]?.h??b.h),l=Math.min(o,c,pins[i]?.l??b.l)
+  return {o:P(o),c:P(c),h:P(up?h:l),l:P(up?l:h)}
+ })
+ return {id,k,n,data,task,hint,why,read,guides,marks,zones,at,target:fail?-1:t,event:t,check,interval,baseTime,reference,sign,base}
+}
+
+
+const order=[0,1,2,3,9,10,11,4,5,12,6,7,8]
+const nextLesson=i=>order[order.indexOf(i)+1]
+const more=[
+['Order Block','OB','layers','An order block marks the origin of a decisive move through a swing. Here we use the full range of the final opposite-colour candle before that drive. Other traders use the body or a cluster of bars.','Bullish block','Find a close through a swing high. Trace the upward drive back to the last down candle and mark its low and high.','Bearish block','Find a close below a swing low. Walk back through the sell-off to the last up candle. Extend its range to the right.','A candle chart cannot identify who placed orders there or whether any remain. Treat a block as a zone to investigate.'],
+['Breaker Block','BB','shift','A breaker begins with an order block that fails. When gold closes through the far side of that block, the same prices can take on the opposite role. A return gives you a chance to test the idea.','Bullish breaker','A bearish block originally precedes a decline. A rally closes above its high. On a return from above, look for evidence that buyers hold the old ceiling.','Bearish breaker','A bullish block originally precedes a rally. A decline closes below its low. A bounce back from underneath tests the old floor as resistance.','Some ICT models also require a liquidity run and a shift in structure. This exercise grades the first close through a known block. A successful retest is a separate observation.'],
+['Rejection Block','RB','candle','A rejection block isolates the long wick left when price probes beyond a swing and returns. This course requires a sweep, a wick at least as large as the body and a confirming close on the next bar.','Lower wick','At a swept low, draw from the candle low to the lower of open and close. A following close above the body confirms our bullish example.','Upper wick','At a swept high, draw from the higher of open and close to the high. A following close below the body confirms our bearish example.','This wick-to-body test is a practice convention. A tiny body can make even an ordinary wick look large. Check the size relative to surrounding bars.'],
+['Profile Shapes','','profile','Read the distribution from high prices at the top to low prices at the bottom. Each horizontal bar represents activity at one price. Start with where the volume clusters, then look at the thinner areas between clusters.','Location','D has one central bulge. P concentrates near the highs and lowercase b near the lows. Uppercase B has two distinct concentrations.','Context','Compare the early and late parts of a session. The finished histogram alone loses the order of trades. The same shape can follow a rally or a sell-off.','These are visual descriptions. The four common letter shapes have many variations and there is no universal list. Leave an ambiguous shape unclassified.']
+]
+more.forEach(([name,abbr,icon,intro,a,b,c,d,tip])=>lessons.push({name,abbr,icon,intro,keys:[[a,b],[c,d]],tip,quiz:[]}))
+const depth=[
+['Mark the pool before the move','Use a completed session high, a clear swing or two roughly equal peaks. Draw a narrow band if the tips differ. A high near 3340.10 and another at 3340.23 form a cluster. Use 3340.23 as the outer test and keep it fixed.','Separate a sweep from acceptance','A wick through the band followed by a close back inside is our sweep. Several closes above and a pullback that holds the upper edge suggest acceptance. A close exactly on the boundary meets neither strict test.','Do the replay twice','First pause on the excursion. Say which orders might be triggered. Then advance three bars and check whether price actually moved away. A failed sweep can still be correctly labelled.','Gold closes at 3340.28 after touching 3340.70. Was the 3340.23 high swept under this rule?','No. The close is still above 3340.23. A later reversal would be a different observation.'],
+['Choose the scale','On a five-minute chart, mark a high with at least two lower highs on either side. Confirm it only after those two following bars close. Ignore tiny internal peaks when judging the broader leg.','Work from the last pullback','In rising structure, the last pullback that launched a new high becomes a useful reference low. A close through the prior high continues the sequence. Reverse the test in a falling market.','Test follow-through','Watch the next pullback. Holding above the old peak strengthens the continuation case. A fast close back into the range warns that the breakout may have failed. Record both the break and the later failure.','If gold breaks a five-minute high inside an hourly downtrend, did the hourly trend change?','You have evidence about five-minute structure only. Recheck the hourly swing on completed hourly bars.'],
+['Find the swing that mattered','In an uptrend, trace the final push to a new high back to its starting trough. That trough is the protected low for this test. A small dip halfway up the push may only be internal structure.','Identify the first challenge','A body close below the protected low breaks the higher-low sequence. An isolated wick that recovers can be a sweep instead. In a downtrend the equivalent test is a close above the last protected lower high.','Build a second hypothesis','After a bearish change, look for a lower high and a fresh downside break. If gold recovers the protected low and makes a new high, the first warning failed. Avoid relabelling the original event after the fact.','Gold makes a higher high after breaking only a minor internal low. What changed?','Short-term structure weakened briefly. The protected low held, so there was no external bearish CHoCH on this scale.'],
+['Define the gap precisely','Number three consecutive completed bars. For a rise, subtract the first high from the third low. For a fall, subtract the third high from the first low. Only a positive result leaves a gap.','Track the depth of a revisit','Mark the near edge, midpoint and far edge. For a bullish zone from 3371.20 to 3372.40, a pullback to 3371.80 reaches the midpoint. The far edge is still untouched.','Check what happens after contact','A touch, a full traversal and a close through the far edge are different events. Here a close below a bullish gap retires the original support idea. A later reaction from below is a new hypothesis.','The first high and third low both equal 3371.20. Is there a bullish FVG?','No. The wicks meet, leaving a width of zero. A large middle body alone cannot create the gap.'],
+['Read execution, then price','A marketable buy consumes an offer. A marketable sell consumes a bid. Each execution has a counterparty. Signed volume tells you which side initiated the trade under the chosen classification.','Compare totals with the extremes','Add each row’s ask minus bid for bar delta. Compare it with where the bar closed. Strong positive delta near a high with almost no upward progress can fit absorption. A later hold above the high weakens that explanation.','Check your source','An XAUUSD quote feed can count updates while providing no executed bid/ask split. This table simulates classified executions. An exchange gold futures footprint describes that contract and venue, with different prices and hours.','A row shows 250 at bid and 280 at ask. Another shows 7 at bid and 82 at ask. Which has stronger positive delta?','The smaller row has +75 versus +30. The first has more total volume, 530 versus 89. These answer different questions.'],
+['Fix the measurement window','Choose one session or a fixed swing before reading the profile. Keep the feed, anchor and row size constant when comparing days. A visible-range profile can change simply because you zoomed.','Build value from the POC','Our calculation starts at the busiest row. Add the larger adjacent row, one at a time, until the total reaches at least 70%. Ties go to the higher price. Other platforms can pair rows or stop sooner. We report row centres.','Test the edges','A thick high-volume node (HVN) shows past concentration. A thin low-volume node (LVN) shows little past activity. Watch whether new activity builds in the thin region. The old map can become stale as the session evolves.','If gold briefly trades above VAH, has value moved up?','A single print only extends the range. Look for sustained trading higher and a shift in the developing volume distribution.'],
+['Build the first hour','With 30-minute brackets, take the highest and lowest prices reached by A and B together. This is the initial balance. A later C above it extends the range. It says little about whether that extension will hold.','Read a single print in context','A lone letter inside the profile means only one bracket visited that row. If a later bracket returns, the row now contains two letters. Thin edges and an isolated interior passage have different contexts.','Compare time and volume','A row touched briefly by six brackets scores six TPOs. One huge transaction in a single bracket scores one. A high-volume price can therefore sit away from the most frequently visited price.','A touches 3351.00 ten times and B never reaches it. C later touches it once. What does the row show?','AC, two letters. You cannot work out minutes spent there or volume traded from those two letters.'],
+['Lock the reference','Select a closed candle and keep its complete wick range fixed. Use the same chart timezone and timeframe for both bars. Different broker boundaries can change which ticks fall inside an hourly candle.','Check exactly one bar','Here the next candle must cross one edge and finish strictly inside the range. Skip a candle that takes both extremes. OHLC data alone does not tell you which extreme came first.','Measure the remaining room','Compute the midpoint before inspecting the reclaim. If the close has already crossed it, count that landmark as passed. A return to the swept edge can invalidate the idea before the opposite side is reached.','The reference is 3330 to 3342. The next bar trades down to 3328 and closes at 3330. Does it qualify?','No. The close sits on the boundary. We require a close strictly between 3330 and 3342.'],
+['Anchor to the market date','Set Tokyo to 09:00–18:00 and London and New York to 08:00–17:00 in each city. Convert each endpoint separately. These windows describe study periods for gold, not guaranteed broker availability.','Check overlap in Australian time','Compare London’s finish with New York’s start. If New York begins before London ends, both windows apply during that interval. A Melbourne midnight can fall on the next calendar day.','Keep a session journal','Record the reference date, feed timezone, previous range and first reaction near an edge. Mark scheduled releases separately. Compare similar windows across multiple days before attributing a move to the session.','Why might a New York window shift in March even if Melbourne did not change its clock?','The United States can change offsets on a different date. Converting the market date via the city time zones handles that mismatch.'],
+['Work backwards from displacement','Find a strong directional leg that closes beyond an existing swing. Compare its progress with recent overlapping candles. Trace it back to the final opposing candle immediately before the drive. Without the break, keep the candidate unconfirmed.','Draw one consistent zone','Use wick low to wick high throughout this course. A candle from 3352.20 to 3353.60 has a midpoint of 3352.90. A different body-only convention produces different boundaries. Record which one you used.','Judge a revisit','A first return is sometimes called mitigation. Did price leave quickly, stall in the zone, or close through its far edge? Here a bullish block fails on a close below the low. A bearish one fails above the high.','Three red candles precede a strong push up. Which one gets marked here?','The final down candle immediately before the drive, once a swing breaks. A multi-candle base is another convention.'],
+['Establish the original role','Locate an already confirmed order block. For example, a rally from a bullish block takes a prior high. Mark the original low and high before looking for the later failure. A generic horizontal line alone is insufficient.','Separate failure and retest','A decisive close below the bullish block’s low invalidates it. On the next rally into the band, inspect whether price stalls or reclaims the whole band. This test is later than the failure candle.','Know when to abandon the flip','A close back above the entire proposed bearish breaker invalidates that resistance idea here. If there is never a retest, record an untested flip. An untouched zone provides no evidence of how it would respond.','Gold dips below a bullish block’s low but closes within its range. Is the bearish breaker confirmed?','No. There was a probe, but the original zone has not failed on a closing basis.'],
+['Measure the wick','The upper wick is high minus the larger of open and close. The lower wick is the smaller of open and close minus low. Body length is the absolute difference between open and close.','Require a meaningful location','Look for a sweep beyond a pre-existing extreme and a return inside. A large wick in the centre of a congested range lacks the location test. Check the following close before treating the wick as confirmed.','Distinguish the three blocks','A rejection block uses the wick of the rejecting candle. An order block uses the source of displacement. A breaker reuses an order block only after failure. A close through the rejection wick’s extreme retires this idea.','Gold opens at 3382, reaches 3387 and closes at 3381. What would you shade at a rejected high?','The upper wick from 3382 to 3387. The body is one dollar wide. You still need the prior high, a reclaim and a confirming close.'],
+['Count the concentrations','Find broad clusters across neighbouring prices. One isolated spike can reflect a single busy row. Two sustained clusters separated by a distinct low-volume valley support a B interpretation.','Check how the shape developed','A P after a decline can be consistent with short covering. A P that keeps adding volume near the highs can show new acceptance. Use the path of price and development of value to distinguish those stories.','Change one setting at a time','Switch between fine and coarse bins in the explorer. Combining adjacent prices can hide a thin valley. Then compare the same interval on your usual feed. Keep mixed profiles in your sample.','Does a B shape show which distribution came first?','No. It shows two concentrations. You need time-ordered candles or a developing profile to establish sequence.']
+]
+const extras=[
+[['Gold spikes below a low, then stays below for four closes. Which reading fits best?','A same-bar reclaim|Possible acceptance below|A confirmed upside reversal',1,'Repeated closes outside favour acceptance over immediate rejection.'],['Which high tests the outside of a 3340.10–3340.23 cluster?','3340.10|3340.16|3340.23',2,'Clearing the outer high requires trading beyond 3340.23.']],
+[['Which level best tests continuation in a falling trend?','The prior swing low|The latest lower high|The opening print',0,'A fresh closing low continues the falling structure.'],['A confirmed break quickly falls back into the range. What should you log?','An automatic reversal|No break ever happened|A break with failed follow-through',2,'Separate what qualified at the time from what happened later.']],
+[['Which low matters most in the rising sequence?','The smallest red bar|The trough that launched a new high|The first candle of the day',1,'That trough supports the observed rising structure.'],['After a bearish CHoCH, what strengthens the bearish reading?','A new all-time high|A lower high and a fresh downside break|One inside candle',1,'This supplies evidence of a developing lower-high and lower-low sequence.']],
+[['Gold’s first high is 3312.30 and third low is 3313.10. What is the midpoint?','3312.70|3313.00|3312.40',0,'Average the two boundaries.'],['The third low equals the first high. How wide is the bullish gap?','$0.01|One candle|Zero',2,'A strict gap needs separation.']],
+[['Two rows have deltas of +80 and −110. What is their combined delta?','+190|−30|+30',1,'Sum the signed values.'],['Can a spot quote update count provide true executed bid and ask volumes?','Yes, if it is a five-minute chart|Yes, with enough history|No',2,'Actual execution data or a defined estimation method would be needed.']],
+[['A valley divides two wide clusters. What is the valley?','An LVN|A second POC|A time bracket',0,'It has relatively low activity compared with the adjacent nodes.'],['A 70% target has 68% in range and the next row adds 6%. Where does this exercise stop?','68%|74%|100%',1,'We include whole rows until the threshold is reached.']],
+[['What is the initial balance here?','Last two letters|Full profile|Range of A and B together',2,'Two 30-minute brackets cover the first hour.'],['A later bracket crosses an interior single print. What changes?','The row now has multiple visits|The original letter disappears|The price doubles',0,'Keep the old mark and add the later letter.']],
+[['Which bar should you skip in this one-sided CRT exercise?','A low sweep only|A sweep of both ends|An upper sweep only',1,'OHLC does not resolve the order of the extremes.'],['What is halfway from 3318 to 3332?','3322|3327|3325',2,'Add the two edges and divide by two.']],
+[['Which clock anchors the London study window?','London local time|Fixed Melbourne time|UTC all year',0,'The city clock tracks British daylight saving.'],['A study window is open. Can your broker still be closed?','Never|Yes|Only at a new high',1,'Trading availability follows the provider’s schedule.']],
+[['What confirms our bullish OB?','Any red candle|A drive that closes above a swing|A long upper wick',1,'The confirmed move gives the origin context.'],['What range do we mark?','Only the close|Only the body|The full high to low',2,'Other methods exist. Here the wick extremes bound the zone.'],['A bullish OB fails on which close?','Below its low|Inside its top half|Above its high',0,'This invalidates the original support idea.'],['Which candle precedes a bearish drive under our OB convention?','Last green candle|First red candle of the day|Biggest red candle',0,'Find the final opposing bar before displacement.'],['Which fact can a candle chart establish?','A fund is still buying|The prices reached|Unfilled order quantity',1,'Price alone does not identify outstanding orders.']],
+[['What must exist first?','A failed order block|An isolated wick|A volume spike',0,'A breaker reuses a previously valid block.'],['Which failure supports a bullish breaker?','A bullish block breaks down|A bearish block breaks up|A bearish block holds',1,'The old ceiling can be tested from above.'],['Does a wick beyond the block confirm failure here?','Always|Only on gold|No, a close is needed',2,'Use a consistent closing test.'],['Gold never returns to the failed zone. What can you record?','Untested role change|Successful retest|Confirmed support',0,'The reaction has not been observed.'],['A bearish breaker is reclaimed above its high. What now?','Widen the zone|Retire that resistance idea|Assume a guaranteed fall',1,'A close through the opposite edge contradicts our rule.']],
+[['Which part defines a bullish rejection block?','Whole candle|Upper wick|Lower wick',2,'Mark the swept low up to the lower body edge.'],['High 3350, open 3347, close 3346. Upper wick length?','$3|$4|$1',0,'Use the larger body price, 3347.'],['Which location meets our test?','Midrange wick|Wick through a prior swing with a reclaim|Small inside bar',1,'A visible prior extreme establishes the sweep.'],['What confirms a bearish rejection in our exercise?','A close above the tip|A doji within the body|Next close below the body',2,'The next bar must continue away from the high.'],['What cancels a bullish rejection idea?','A close below the wick low|A second green candle|A rally away',0,'Price has closed beyond the rejected extreme.']],
+[['Which shape has most activity high and a thin lower tail?','P|b|D',0,'A capital P has its broad section at the top.'],['What distinguishes B from b?','B is only bearish|B has two broad nodes|b has no volume',1,'Lowercase b has one dominant lower bulge.'],['A central bulge tapers at both extremes. Which shape?','P|B|D',2,'This resembles a balanced distribution.'],['What can a P shape prove about short covering?','It proves all shorts closed|It cannot identify motives|It rules out new buying',1,'You need more than the finished histogram to infer positioning.'],['What can coarse price rows obscure?','A narrow LVN|The quote currency|The session date',0,'Grouping neighbouring levels can merge two peaks.']]
+]
+lessons.forEach((l,i)=>{
+ l.min=[11,11,11,12,12,14,11,10,10,13,13,12,15][i]
+ l.quiz.push(...extras[i].map(([q,opts,a,w])=>[q,opts.split('|'),a,w]))
+})
+lessons[3].quiz[1]=['Gold falls. The first low is 3325.00 and the third high is 3322.00. Where is the gap?',['Below 3322','Above 3325','3322 to 3325'],2,'The third high is below the first low. Those wick tips bound the gap.']
+lessons[6].quiz[1][0]='Gold visits 3325 five times within block A. How many A letters appear there?'
+lessons[7].quiz[1]=['The reference range is 3390 to 3400. Which bar reclaims the low?',['Low 3388, close 3393','Low 3388, close 3389','Low 3392, close 3396'],0,'Only the first one traded below the low and closed inside.']
+lessons[4].tip='This footprint uses simulated executions. An XAUUSD quote feed does not provide a consolidated ledger of global spot gold trades.'
+lessons[5].tip='Some XAUUSD feeds report tick volume, a count of price updates. Compare like with like. A futures volume profile covers contracts traded on a particular exchange.'
+lessons[8].intro='Use broad Tokyo, London and New York windows to compare gold activity. The map converts each market’s local clock to your selected Australian city on the chosen business date.'
+
+
+const shapes=[
+ ['D','Balanced','One wide centre with thinner extremes. Gold has traded most around a central band, often during rotation.','Compare a return inside value with several closes and growing volume outside it. The latter weakens the balance reading.',[8,13,18,32,48,57,82,75,97,88,78,64,40,45,23,15,7]],
+ ['P','Upper concentration','One broad area near the highs and a thin tail below. A fast rally followed by higher balance can create this. Short covering is one possible cause.','Check whether later activity stays high or falls back through the tail. You cannot identify short covering from shape alone.',[17,41,71,94,83,79,53,30,21,16,19,12,9,11,6,7,3]],
+ ['b','Lower concentration','One broad area near the lows with a thin upper tail. A fall followed by lower balance can create this. Long liquidation is one possible cause.','Look for acceptance below the old value area. A recovery into the tail challenges a simple bearish interpretation.',[4,6,12,7,16,10,14,24,19,36,53,78,92,81,59,37,14]],
+ ['B','Double distribution','Two substantial volume clusters with a distinct valley between them. Gold found activity in two price regions during the chosen interval.','Find the LVN between the nodes. Does price pass through it again or build new volume in the valley? Watch which cluster is developing last.',[11,29,59,85,77,68,38,20,11,23,39,79,94,86,60,31,12]],
+ ['Thin','Elongated or I','Low activity per row across a long range, with little sustained concentration. A rapid directional move can leave this footprint.','Use a common horizontal scale. Thin bars can also reflect sparse data. Read the time sequence to determine direction.',[8,14,17,20,14,18,23,17,14,20,12,10,16,14,18,12,6]],
+ ['Multi','Multiple distributions','Three or more clear clusters. A long composite can combine several different periods of balance or several session moves.','Split the window by day or session. Look for which cluster is still gaining activity and which belongs to an earlier period.',[19,70,86,49,18,11,45,78,95,64,22,9,41,74,82,49,16]],
+ ['Mixed','Irregular or developing','Several uneven shelves with no clear family. News, a short sample or bin size can make the structure ambiguous.','Check the feed and anchor, then wait for more observations. Leave the profile unclassified if a small change of bins changes your answer.',[24,44,18,70,41,62,66,38,49,72,32,44,64,41,42,23,29]]
+]
+let shapeIndex=0,coarse=false
+function distribution(index,k=0,group=false){
+ const r=seedRandom((index+3)*971+k*881),out=[]
+ const hist=shapes[index][4].map(x=>Math.round(x*(k?.78+r()*.45:1)*3))
+ for(let i=0;i<hist.length;i+=group?2:1)out.push(group?hist[i]+(hist[i+1]||0):hist[i])
+ const factor=group?660:330
+ return `<div class="distribution" role="img" aria-label="Simulated gold volume from high to low price. Each horizontal row shows activity.">${out.map((v,i)=>`<div><span>${px(337800+1300*k-i*(group?100:50))}</span><i><em style="width:${Math.min(100,100*v/factor)}%"></em></i><small>${v}</small></div>`).join('')}</div>`
+}
+let setupIndex=0,failedRetest=false
+// Each study uses a completed, simulated profile. Its levels remain fixed for the subsequent candle sequence.
+const profileIdeas=[
+ {
+  watch:'Start at the two value edges while gold is rotating inside the range.',
+  avoid:'Skip new range trades in the busy middle near the POC. Stop fading the edge if price holds outside and activity builds there.',
+  cases:[
+   ['Long at VAL','VAL',1,'reject','Gold is rotating inside value. A dip below VAL closes back above it.','The POC is the first area to reassess. VAH only comes into view if the rotation continues.'],
+   ['Short at VAH','VAH',-1,'reject','Gold is rotating inside value. A push above VAH closes back below it.','Look first towards the POC. Reassess there before considering VAL.'],
+   ['Break above VAH','VAH',1,'break','Gold leaves the range to the upside. Wait for closes above VAH and evidence of activity building higher.','The previous session high or the next higher volume cluster is a reference. Skip the idea if there is no room before resistance.'],
+   ['Break below VAL','VAL',-1,'break','Gold moves out of value to the downside. Wait for closes below VAL and activity developing lower.','Watch the prior session low or the next lower volume cluster. A return to value cancels the continuation idea.']
+  ]
+ },
+ {
+  watch:'Check the bottom of the upper cluster near VAL. If gold expands above that cluster, VAH becomes the next retest level.',
+  avoid:'Avoid buying the top of the bulge because it looks like a P. Avoid selling the first VAH touch while new volume is building above it.',
+  cases:[
+   ['Long at VAL','VAL',1,'reject','After a rally, price is holding in the upper cluster. A pullback probes below VAL but finishes back inside.','Watch the upper cluster’s POC first, then VAH if the rotation persists.'],
+   ['Long above VAH','VAH',1,'break','The upper range expands. Wait for sustained closes and growing activity above VAH.','Watch the previous high or the next higher cluster on a wider profile.'],
+   ['Short below VAL','VAL',-1,'break','The upper cluster loses support. Wait for trading to build below VAL before treating this as a breakdown.','Look for the next lower area of established volume. The thin tail alone offers little evidence of support.']
+  ]
+ },
+ {
+  watch:'Start at the top of the lower cluster near VAH. If gold expands downwards, monitor the return to VAL from below.',
+  avoid:'Avoid selling a stretched low because the profile looks bearish. Skip a short at VAH if price is staying above it and building new value.',
+  cases:[
+   ['Short at VAH','VAH',-1,'reject','After a decline, gold is rotating in the lower cluster. A bounce trades above VAH but closes back inside.','Check the lower cluster’s POC first. VAL is a further reference if the rotation lasts.'],
+   ['Short below VAL','VAL',-1,'break','Price leaves the lower cluster and activity develops below VAL. Wait for the bounce back.','Watch the prior low or next lower cluster on a wider profile.'],
+   ['Long above VAH','VAH',1,'break','Gold recovers out of the lower cluster. Look for sustained closes and activity above VAH.','Check the next established cluster above. A thin upper tail does not guarantee a fast rally.']
+  ]
+ },
+ {
+  watch:'Use the low-volume valley (LVN) between the two bulges. Identify which bulge gold is trading in before interpreting the test.',
+  avoid:'Skip trades in the centre of either bulge or when gold keeps crossing the valley. The combined VAH and VAL can hide the boundary between the two auctions.',
+  cases:[
+   ['Upper cluster holds','LVN',1,'reject','Gold approaches from the upper cluster, probes below the valley and closes back on the upper side.','Watch the upper high-volume node (HVN). It can differ from the POC of the combined profile.'],
+   ['Lower cluster holds','LVN',-1,'reject','Gold rises from the lower cluster, probes above the valley and closes back on the lower side.','Watch the lower HVN, where activity concentrated earlier.'],
+   ['Move to upper cluster','LVN',1,'break','Price moves from the lower distribution through the valley and starts holding on the upper side.','Reassess at the upper HVN. A quick trip through the valley alone cannot establish acceptance.'],
+   ['Move to lower cluster','LVN',-1,'break','Price moves from the upper distribution through the valley and starts holding on the lower side.','Watch the lower HVN. Skip the move if price crosses back before the retest.']
+  ]
+ },
+ {
+  watch:'Use the last clear consolidation before the fast move. The direction must come from the candles. These examples assume a prior range edge coincides with the highlighted row.',
+  avoid:'Skip a first-touch reversal at VAH or VAL. Avoid chasing the move through thin volume. If the candles show no prior base, there is no level for this setup.',
+  cases:[
+   ['Uptrend pullback','VAH',1,'break','Assume the last consolidation high overlaps VAH. Gold has broken above that base and made a higher high.','Check the recent swing high. If the pullback erases the impulse, stand aside.'],
+   ['Downtrend bounce','VAL',-1,'break','Assume the last consolidation low overlaps VAL. Gold has broken down and made a lower low.','Check the recent swing low. Abandon the idea if the old base is reclaimed.']
+  ]
+ },
+ {
+  watch:'Map the two clusters nearest price. Start with the thin row separating that pair. Each valley is a different decision point.',
+  avoid:'Avoid a trade based on the full profile’s POC alone. Do not assume gold will cross every cluster. If grouping rows removes the valley, reassess the level.',
+  cases:[
+   ['Upper valley holds','Upper LVN',1,'break','Price has moved from the middle cluster towards the top one. Wait for activity above the upper valley.','The upper HVN is the next area to monitor.'],
+   ['Upper valley fails','Upper LVN',-1,'reject','Gold rallies from the middle cluster, briefly enters the upper one and closes back below the upper valley.','The middle HVN is the next reference.'],
+   ['Lower valley holds','Lower LVN',-1,'break','Price leaves the middle cluster for the lower one. Wait for activity to build below the lower valley.','Reassess at the lower HVN before assuming further downside.'],
+   ['Lower valley fails','Lower LVN',1,'reject','The move down from the middle cluster fails below the lower valley. Gold closes back above it.','Watch for rotation towards the middle HVN.']
+  ]
+ },
+ {
+  watch:'Default to waiting. Use a completed prior range that is clear on the candles. The examples assume its boundary matches the marked row. If no such range exists, skip both.',
+  avoid:'Avoid the middle, shifting POCs and repeated crossings of an unclear edge. A different bin size can change the apparent level. Do not force the profile into a letter.',
+  cases:[
+   ['If a ceiling breaks','VAH',1,'break','Only consider this example if a separate range high overlaps VAH. First wait for the range to resolve upwards and hold.','Check the next established high. If no clear level is visible, keep observing.'],
+   ['If a floor breaks','VAL',-1,'break','Only consider this example if a separate range low overlaps VAL. First wait for it to break and hold below.','Check the next established low. A return to the messy range ends the idea.']
+  ]
+ }
+]
+function shapeGuide(index,group){
+ const input=shapes[index][4],v=[]
+ for(let j=0;j<input.length;j+=group?2:1)v.push(3*(input[j]+(group?input[j+1]||0:0)))
+ const band=valueBand(v),rows={VAH:band.high,POC:band.poc,VAL:band.low}
+ const pick=(a,b,max)=>{
+  let i=a
+  for(let q=a+1;q<=b;q++)if(max?v[q]>v[i]:v[q]<v[i])i=q
+  return i
+ }
+ if(index===3){
+  const upper=pick(0,group?2:5,true),lower=pick(group?5:10,v.length-1,true)
+  rows['Upper HVN']=upper;rows['Lower HVN']=lower;rows.LVN=pick(upper+1,lower-1,false)
+ }
+ if(index===5){
+  const top=pick(0,group?1:3,true),mid=pick(group?3:6,group?4:9,true),low=pick(group?6:12,v.length-1,true)
+  Object.assign(rows,{'Upper HVN':top,'Middle HVN':mid,'Lower HVN':low,'Upper LVN':pick(top+1,mid-1,false),'Lower LVN':pick(mid+1,low-1,false)})
+ }
+ const price=i=>337800-i*(group?100:50)
+ return {v,band,rows,price}
+}
+function markedShape(model,focus){
+ const {v,rows,price,band}=model
+ return `<div class="nodeMap" aria-label="Simulated XAUUSD profile from high to low"><div class="nodeHead"><span>USD/oz</span><span>Activity</span><span>Units</span><span>Levels</span></div>${v.map((a,i)=>{
+  const labels=Object.keys(rows).filter(key=>rows[key]===i),active=labels.includes(focus)
+  return `<div class="nodeRow ${i>=band.high&&i<=band.low?'inValue':''} ${i===band.poc?'peakRow':''} ${active?'focusRow':''}"><span>${px(price(i))}</span><i><em style="width:${a/(coarse?660:330)*100}%"></em></i><span>${a}</span><b>${labels.join(' · ')}</b></div>`
+ }).join('')}<div class="mapLegend"><span>Value area · ${(band.sum/band.total*100).toFixed(1)}%</span><span>Retest level</span></div></div>`
+}
+function testBars(orientation,kind,fail){
+ const a=kind==='reject'?[63,50,55,31,19,-13,21,34,18,11,30,49,42,64]:[-57,-48,-54,-23,-11,18,26,38,20,12,31,54,45,71]
+ if(fail)a.splice(9,5,-14,-26,-17,-46,-56)
+ const up=[5,10,4,8,11,6,4,6,9,7,7,9,7,10],down=[8,6,11,7,3,8,6,8,6,7,4,8,6,7]
+ return a.map((c,i)=>{
+  let o=i?a[i-1]:a[0]+9
+  let h=Math.max(o,c)+up[i],l=Math.min(o,c)-down[i]
+  if(i===9&&!fail)l=-4
+  return {o:orientation*o,c:orientation*c,h:orientation*(orientation>0?h:l),l:orientation*(orientation>0?l:h)}
+ })
+}
+function smallRetest(p,level,dir,kind,fail){
+ const bars=testBars(dir,kind,fail),x=i=>22+22*i,y=u=>108-u*.94
+ const path=bars.map(({o,c,h,l},i)=>{
+ const color=c>=o?'#098373':'#d34858'
+ return `<line x1="${x(i)}" y1="${y(h)}" x2="${x(i)}" y2="${y(l)}" stroke="${color}" stroke-width="1.55"/><rect x="${x(i)-6}" y="${y(Math.max(c,o))}" width="12" height="${Math.abs(o-c)*.94}" rx=".8" fill="${color}"/>`
+ }).join('')
+ return `<div class="testDiagram"><div class="testCaption"><b>XAUUSD · 5m</b><span>Simulated retest</span></div><svg viewBox="0 0 394 217" role="img" aria-label="${level} at ${px(p)} tested from ${dir===1?'above':'below'}. The retest ${fail?'fails':'holds'} on the highlighted candle.">
+ ${[-50,50].map(a=>`<path d="M8 ${y(a)} H319" stroke="#e1e6ef"/><text x="387" y="${y(a)+4}" text-anchor="end" fill="#687289">${px(p+a)}</text>`).join('')}
+ <rect x="209" y="24" width="22" height="165" rx="5" fill="${fail?'#ffe8e5':'#dff6ef'}"/>
+ <path d="M8 108 H319" stroke="#a66309" stroke-width="1.5" stroke-dasharray="5 4"/><text x="387" y="112" text-anchor="end" fill="#87500a" font-weight="700">${px(p)}</text>
+ ${path}<text x="220" y="16" font-weight="650" fill="${fail?'#ac3847':'#076c5d'}" text-anchor="middle">Retest</text>
+ <text x="10" y="207" fill="#566279">${kind==='reject'?'Probe and reclaim':'Break and hold'}</text><text x="313" y="207" text-anchor="end" fill="#566279">${fail?'Failed test':'Held test'}</text></svg></div>`
+}
+function retestGuide(model,idea){
+ const [name,level,dir,kind,context,next]=idea.cases[setupIndex],p=model.price(model.rows[level])
+ const long=dir>0,side=long?'above':'below',wrong=long?'below':'above',aim=long?'high':'low'
+ const a=testBars(dir,kind,failedRetest)
+ const test=`Wait for a return to ${level} from ${side}. The test candle must close ${side} ${px(p)}. For this example, look for the next candle to close ${side} the test candle’s ${aim}.`
+ const result=failedRetest?`The retest closes at ${px(p+a[9].c)}, ${wrong} ${level}. The next bar stays ${wrong} it. Skip this ${long?'long':'short'} idea and reassess the range.`:
+ `The retest closes at ${px(p+a[9].c)}. The next close at ${px(p+a[10].c)} clears its ${aim} of ${px(p+(long?a[9].h:a[9].l))}. This meets the example’s confirmation rule. A later close back ${wrong} ${level} cancels the idea.`
+ return `<section class="testGuide"><div class="testHead"><h3>What to wait for</h3><div class="testButtons" role="group" aria-label="Retest outcome">${['Holds','Fails'].map((label,i)=>`<button data-action="outcome" data-i="${i}" aria-pressed="${failedRetest===!!i}">${label}</button>`).join('')}</div></div>
+ <div class="testGrid">${smallRetest(p,level,dir,kind,failedRetest)}<div class="testCopy"><h3>${long?'Long':'Short'} example · ${level} ${px(p)}</h3><p>${context}</p><p>${test}</p></div></div>
+ <p class="testResult ${failedRetest?'noHold':''}"><b>${failedRetest?'Stand aside':'Confirmation'}</b> · ${result}</p>
+ <p class="nextArea"><b>${failedRetest?'Reset':'Next area to watch'}</b> · ${failedRetest?'Wait for fresh evidence on the correct side and a new retest. A failed setup does not automatically justify the opposite trade.':next}</p></section>`
+}
+function explorer(){
+ const [key,title,read,test]=shapes[shapeIndex],idea=profileIdeas[shapeIndex],m=shapeGuide(shapeIndex,coarse),level=idea.cases[setupIndex][1]
+ return `<div class="explore goldStudy">
+ <div class="shapeButtons" role="group" aria-label="Profile shape">${shapes.map(([k],i)=>`<button data-action="shape" data-i="${i}" aria-pressed="${i===shapeIndex}">${k}</button>`).join('')}</div>
+ <h2>${key} · ${title}</h2><p class="shapeIntro">${read}</p>
+ <div class="testButtons scenarios" role="group" aria-label="Market behaviour to study">${idea.cases.map(([name],i)=>`<button data-action="setupView" data-i="${i}" aria-pressed="${i===setupIndex}">${name}</button>`).join('')}</div>
+ <div class="testGrid">${markedShape(m,level)}<div class="testCopy"><h3>Where to look</h3><p>${idea.watch}</p><h3>Where to avoid</h3><p>${idea.avoid}</p><button class="text binButton" data-action="coarse">${coarse?'Use $0.50 rows':'Combine adjacent rows'}</button><p class="secondary">${coarse?'$1.00 rows, last row partial':'$0.50 rows'} · Simulated units. Each label shows the highest quoted level in its row.</p></div></div>
+ ${retestGuide(m,idea)}
+ <details class="self"><summary>How to read the levels</summary><p>Freeze a completed profile before studying later candles. VAH and VAL are the high and low of the value area. Starting at the busiest row (POC), we add the busier adjacent row until at least 70% of activity is included. A high-volume node (HVN) is a local cluster. A low-volume node (LVN) is a thin area between clusters.</p><p>${test}</p><p>These 5-minute candles illustrate a later test. A histogram alone cannot show the order of moves. A retest means price leaves a level and returns to it. A brief wick across is allowed here. If price never returns or fails to confirm, skip the example. These rules are illustrative and have no verified win rate.</p><p>Gold prices are USD per troy ounce. Spot gold activity varies by feed. Keep the source, session and bin size consistent.</p></details></div>`
+}
+function updateStudy(el){
+ const stage=el.closest('.stage'),q='[data-action="'+el.dataset.action+'"]'+(el.dataset.i===undefined?'':'[data-i="'+el.dataset.i+'"]')
+ stage.innerHTML=explorer()
+ stage.querySelector(q)?.focus({preventScroll:true})
+}
+function levelIntro(){
+ return `<section class="edgeIntro"><h3>Should you look for a long or short at VAH or VAL?</h3><p>Start with a completed profile. In balance, look for a move outside value that fails. During expansion, check whether price can hold outside value instead. One touch is insufficient.</p>
+ <div class="edgeTable"><b>Reference</b><b>Returns inside</b><b>Holds outside</b><b>VAH</b><span>Short example after a retest from below</span><span>Long example after a retest from above</span><b>VAL</b><span>Long example after a retest from above</span><span>Short example after a retest from below</span></div>
+ <p>In a balanced market the POC is often a place to reassess a rotation. Starting there can leave little room before the next obstacle. Two or more clusters call for a closer look at the valleys between them.</p>
+ <a class="text" href="#learn/13">Compare retests across all seven profile shapes</a></section>`
+}
+
+
+function shapeDrill(k){
+ const target=[0,3,1,2,4,5,6][k-1]
+ return {target,task:'Which description best fits this XAUUSD distribution? Use both the location and number of broad clusters.',hint:'High prices are at the top. Look for one central cluster, one off-centre cluster, a divided distribution or no clear centre.',why:shapes[target][1]+'. '+shapes[target][2],render:()=>`<div class="explore shapeSplit">${distribution(target,k)}<div class="shapeAnswers"><b>Choose a shape</b>${shapes.map(([key,name],i)=>`<button class="answerPick ${pickCls(i)}" data-pick="${i}">${key} · ${name}</button>`).join('')}<p class="secondary">Fixed scale · 330 activity units at full width</p></div></div>`}
+}
+function valueBand(vol){
+ const poc=vol.indexOf(Math.max(...vol)),total=vol.reduce((a,b)=>a+b,0)
+ let high=poc,low=poc,sum=vol[poc]
+ while(sum<total*.7){
+  if((vol[high-1]??-1)>=(vol[low+1]??-1))sum+=vol[--high]
+  else sum+=vol[++low]
+ }
+ return {poc,total,sum,high,low}
+}
+function profileData(id,k){
+ const top=333800+1700*k+id*170,F=i=>px(top-i*25)
+ let rows,task,why,hint,target,read,band
+ if(id===4){
+  rows=[
+  [[36,42],[87,69],[108,121],[78,193],[171,143],[139,162],[215,146],[89,72],[32,55]],
+  [[57,23],[152,96],[128,134],[194,68],[136,169],[74,162],[151,172],[60,84],[57,34]],
+  [[27,61],[138,129],[201,220],[74,159],[155,218],[117,125],[86,195],[154,62],[33,46]],
+  [[18,46],[114,151],[171,192],[96,63],[206,147],[123,109],[112,115],[147,87],[41,29]]][k]
+  const values=rows.map(([b,a])=>k===3?b+a:a-b)
+  target=values.indexOf(k===1?Math.min(...values):Math.max(...values))
+  const [b,a]=rows[target]
+  task=['','Select the most negative delta.','Find the largest positive delta.','Which row has the most total executed volume, regardless of side?'][k]
+  hint=k===3?'Add the two sides. Delta would measure something different.':'Subtract bid volume from ask volume. Keep the sign of the result.'
+  why=`At ${F(target)}, ${a} ${k===3?'+':'−'} ${b} = ${values[target]}. ${k===3?'That is the greatest combined volume.':'Compare signed differences across the rows.'}`
+  read=why+` Across this entire table, signed delta is ${values.reduce((a,b)=>a+b,0)}. The row with the greatest buying imbalance need not have the most volume. Compare the busiest prices with the close before forming a view.`
+ }else if(id===5){
+  rows=[[19,44,85,147,188,229,168,101,67,38,14],[13,35,56,97,108,177,225,240,102,59,21],[49,97,151,121,65,26,71,169,136,82,13],[10,38,104,238,196,164,93,82,55,15,10]][k]
+  band=valueBand(rows)
+  const {poc,high,low,sum,total}=band
+  target=[poc,poc,5,high][k]
+  task=['','Select the volume point of control for this profile.','Select the low-volume valley between the two main clusters. Ignore the outer tails.','Start at the POC and add the larger adjacent row until you reach 70%. Select the highest included row (VAH).'][k]
+  hint=['','Find the row with the highest single count.','The valley is flanked by thicker rows on both sides. Keep both clusters in view.',`The total is ${total}. Start at the largest row, compare the two outer neighbours and stop once you include at least ${Math.ceil(total*.7)} units.`][k]
+  read=`The longest row at ${F(poc)} holds ${rows[poc]} units. The value area spans ${F(low)} to ${F(high)} and contains ${sum} of ${total} units (${(100*sum/total).toFixed(1)}%). Its boundaries can move when the session or row size changes.`
+  why=k===2?`The interior valley at ${F(5)} has ${rows[5]} units. The peaks on either side are ${F(2)} and ${F(7)}. A thinner outer tail does not separate those peaks.`:read
+ }else{
+  const spans=[[[3,8],[2,6],[0,5],[1,4],[3,7],[4,9],[4,6]],[[0,4],[2,6],[4,8],[3,7],[1,5],[4,7],[4,9]],[[4,9],[3,7],[0,6],[1,5],[2,6],[3,7],[4,9]],[[0,4],[1,3],[2,4],[3,8],[6,9],[6,8],[7,9]]][k]
+  rows=Array.from({length:10},(_,i)=>spans.map(([a,b],j)=>a<=i&&i<=b?'ABCDEFG'[j]:'').join(''))
+  target=[4,4,3,5][k]
+  task=['','Find the price visited by the most distinct half-hour blocks.','Select the high of the initial balance, using only A and B.','Which interior row is a single print between two more frequently visited regions?'][k]
+  hint=['','Count distinct letters, regardless of volume.','Start at the highest price and look for the first A or B.','Exclude the high and low tails. Look for just one letter between the clusters.'][k]
+  why=[`All seven brackets touch ${F(4)}. The A and B range extends from ${F(8)} to ${F(2)}. C then extends the high while F later extends the low. A row with seven letters may have been touched only briefly each time.`,`All seven time brackets visited ${F(4)}. The other rows have fewer distinct visits.`,`B reaches ${F(3)} while A tops out at ${F(4)}. Higher prices belong to later brackets.`,`Only D traded at ${F(5)}. Additional brackets visited the nearby rows on each side, leaving an interior single print.`][k]
+  read=why
+ }
+ return {rows,target,task,why,hint,read,F,band}
+}
+function profile(id,ex,show){
+ const {rows,target,F,band}=profileData(id,ex?round+1:0)
+ const tag=ex?'button':'div'
+ return `<div class="hist ${ex?'interactive':''}"><div class="hrow"><span>Price</span>${id===4?'<span>Bid</span><span>Ask</span><span>Delta</span>':id===5?'<span>Activity by price</span><span>Units</span>':'<span>30-minute blocks</span><span>Visits</span>'}</div>
+ ${rows.map((row,i)=>{
+ const [b,a]=id===4?row:[],mark=show&&i===target
+ return `<${tag} class="hrow ${ex?pickCls(i):''} ${show&&band&&i>=band.high&&i<=band.low?'va':''} ${mark?'peak':''}" ${ex?'data-pick="'+i+'"':''}><b>${F(i)}</b>${id===4?`<span class="bid" style="--w:${b/2.3}%">${b}</span><span class="ask" style="--w:${a/2.3}%">${a}</span><strong>${show?(a>b?'+':'')+(a-b):'·'}</strong>`:id===5?`<span><i class="volume" style="width:${100*row/Math.max(...rows)}%"></i></span><strong>${row}</strong>`:`<span class="letters">${[...row].map(c=>'<i>'+c+'</i>').join('')}</span><strong>${row.length}</strong>`}</${tag}>`
+ }).join('')}
+ <p class="secondary">${id===4?'Simulated executions · Bid sells and ask buys'+(show&&!ex?' · Largest positive delta highlighted':''):id===5?'Simulated units · $0.25 rows'+(show?' · Shading shows the 70% value area.':''):'Each letter marks one visit per bracket.'}</p></div>`
+}
+function sessionTest(k){
+ const d=['2026-07-14','2026-01-15','2026-03-18','2026-10-28'][k]
+ const target=[0,1,2,0][k],m=marketTimes(d),stamp=m[target][1]+[0,120,370,95][k]*60000
+ return {d,target,task:`Which one study window contains ${clock(stamp,zone())} in ${city()} on ${dateText(dayString(stamp,zone()))}? Choose its bar.`,
+ hint:'Check the local calendar date first. Then compare the time with both ends of each window.',
+ why:`The timestamp is inside the ${markets[target][0]} window, ${localTime(m[target][1],d)} to ${localTime(m[target][2],d)} in ${city()}. Both other windows are closed at that moment.`}
+}
+const rounds=id=>id===12?7:3
+function example(id,k){
+ return isTape(id)?tape(id,k):id===8?sessionTest(k):id===12?k?shapeDrill(k):shapes[0]:profileData(id,k)
+}
+const exercise=()=>example(current,round+1)
+const pickCls=i=>selected===i?'selected':''
+
+
+let round=0, playhead=Infinity,observer,custom=null
+const flag='<svg class="gold" width="28" height="24" viewBox="0 0 32 26" aria-hidden="true"><path d="M2 20 7 8h16l7 12z" fill="#B87A12"/><path d="M7 8 13 4h14l-4 4z" fill="#FFDC78"/><path d="M23 8 27 4l4 12-1 4z" fill="#875619"/><path d="M4 18 8 9h13l5 9z" fill="#F7BD41"/><path d="m9 14 2-3h7l2 3z" fill="#FFDA77"/></svg>'
+function chartFrame(id,mode='example'){
+ const ex=mode==='drill',lab=mode==='lab',session=id===8
+ const candle=lab||isTape(id)
+ const label=lab?'Replay':({4:'Footprint',5:'Volume',6:'TPO',7:'1h',8:'Study windows',12:'Profile'})[id]||'5m'
+ let m=candle?(lab?labSample():tape(id,ex?round+1:0)):null
+ let count=m?Math.min(m.data.length,playhead):0
+ const show=ex?drillRevealed():annotated
+ return `<div class="chartbox" data-id="${id}" data-mode="${mode}">
+ <div class="chartbar"><div class="row">${session?icon('globe'):flag}<b>${session?'Session map':'XAUUSD'}</b><span class="sep"></span><strong class="tf">${label}</strong>${session?'':`<span class="sim">${lab&&custom?'Your CSV':'Simulated'}</span>`}</div><div class="row">
+ ${!lab&&!session&&!ex&&id!==12?`<button class="toggle row" role="switch" aria-checked="${show}" data-action="annotate"><span>Labels</span><i></i></button><span class="sep"></span>`:''}
+ <button class="bare expand" data-action="expand" title="Expand chart" aria-label="Expand chart">${icon('expand',18)}</button></div></div>
+ <div class="stage ${id===4?'flow':''}">${session?timeDiagram(sessionTest(ex?round+1:0).d,ex):id===12?ex?exercise().render():explorer():candle?'<div class="plot" tabindex="0" aria-label="Inspect bars with left and right arrows. Press Enter to select in a drill."></div><div class="ohlc"></div>':profile(id,ex,show)}</div>
+ ${candle?`<div class="tapeInfo"><span id="quote"></span><span>${lab&&custom?'File time':id===7?'Hourly bars':'UTC'} · USD/oz</span></div>`:''}
+ ${candle?`<div class="replay"><button data-action="rewind" title="Replay from the first 12 bars" aria-label="Restart replay">${icon('reset',16)}</button><button data-action="prevBar" aria-label="Previous bar" title="Previous bar">${icon('chev',16)}</button><input type="range" aria-label="Visible bars" id="scrub" min="5" max="${m.data.length}" value="${count}"><button data-action="nextBar" title="Next bar" aria-label="Next bar">${icon('chev',16)}</button><output id="frameNo">${count} / ${m.data.length}</output><button data-action="lastBar">All bars</button></div>`:''}
+ </div>`
+}
+function chartInit(){
+ if(observer)observer.disconnect()
+ const plot=$('.plot')
+ if(!plot)return
+ observer=new ResizeObserver(()=>plot.isConnected&&draw(plot));observer.observe(plot);draw(plot)
+}
+function scrub(v){
+ const bar=$('#scrub')
+ if(!bar)return
+ bar.value=v;playhead=+bar.value
+ $('#frameNo').textContent=playhead+' / '+bar.max
+ if(page==='learn'&&tab===1){
+  if(selected!==null&&(selected>=playhead||selected===-1)){selected=null;drillFeedback=null;refreshBody();return}
+  const select=$('#candlePick')
+  if(select)for(const opt of select.options)opt.hidden=+opt.value>=playhead
+ }
+ draw($('.plot'))
+}
+function draw(el){
+ const frame=el.closest('.chartbox'),id=+frame.dataset.id,mode=frame.dataset.mode,ex=mode==='drill',lab=mode==='lab'
+ const m=lab?labSample():tape(id,ex?round+1:0)
+ const show=!lab&&(ex?drillRevealed():annotated)
+ const n=Math.min(m.data.length,playhead),first=lab?Math.max(0,n-80):0
+ const data=m.data.slice(first,n)
+ let w=el.clientWidth,h=el.clientHeight
+ if(w<100||h<100)return
+ const small=w<560,top=23,bottom=h-32,right=w-(small?62:74),left=small?5:11
+ const step=(right-left)/(n-first),body=Math.max(1.35,Math.min(step*.69,32))
+ const high=Math.max(...data.map(d=>d.h)),low=Math.min(...data.map(d=>d.l)),pad=Math.max(5,(high-low)*.09)
+ const y=p=>top+(high+pad-p)*(bottom-top)/(high-low+2*pad),x=i=>left+(i-first+.5)*step
+ const grid='#e9edf3',gray='#64718a',purple='#6945da',teal='#098f7c',red='#e35364',black='#273248'
+ let out='',over=''
+ const rect=(x,y,w,h,fill,r=0)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${fill}"/>`
+ const line=(x1,y1,x2,y2,c=grid,t=1,dash='')=>`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${c}" stroke-width="${t}" stroke-dasharray="${dash}"/>`
+ const txt=(x,y,s,c=gray,align='start',b=480,size=12)=>`<text x="${x}" y="${y}" dominant-baseline="middle" text-anchor="${align}" font-size="${size}" font-weight="${b}" fill="${c}">${esc(s)}</text>`
+ const dot=(i,p,c)=>`<circle cx="${x(i)}" cy="${y(p)}" r="3.6" stroke="${c}" fill="white" stroke-width="1.8"/>`
+ const boxes=[]
+ function tag(xx,yy,s,col=purple,fill='#f1edff'){
+  let len=s.length*6.7+14,L=snap(xx-len/2,2,Math.max(2,right-len-1)),T=snap(yy,13,bottom-9)
+  for(let j=0;j<10&&boxes.some(b=>Math.abs(b.T-T)<22&&L<b.L+b.len+4&&L+len+4>b.L);j++)T=snap(yy+(j%2?1:-1)*(1+Math.floor(j/2))*23,12,bottom-9)
+  boxes.push({T,L,len})
+  over+=rect(L,T-10,len,20,fill,4)+txt(L+len/2,T,s,col,'middle',660,11.5)
+  return [L+len/2,T]
+ }
+ const last=data.at(-1),lastColor=last.c>=last.o?teal:red
+ const raw=(high-low+2*pad)/(small?5:7),unit=10**Math.floor(Math.log10(raw)),tick=Math.max(1,Math.ceil(([1,2,2.5,5,10].find(v=>v*unit>=raw)||10)*unit))
+ for(let i=Math.ceil((low-pad)/tick)*tick;i<high+pad;i+=tick){
+  out+=line(0,y(i),right,y(i))
+  if(Math.abs(y(last.c)-y(i))>19)out+=txt(right+5,y(i),px(i),gray,'start',480,small?11:12)
+ }
+ const stride=Math.max(1,Math.ceil(data.length/(small?4:8)))
+ for(let i=first;i<n;i+=stride){
+  if(x(i)>right-18)break
+  out+=line(x(i),top,x(i),bottom)+txt(Math.max(22,x(i)),h-13,m.at(i),gray,'middle',450,small?10.5:12)
+ }
+ out+=line(right,top,right,bottom)
+ if((show)&&!lab){
+  for(const z of m.zones.filter(z=>z.known<n)){
+   const a=x(z.i)-step/2
+   out+=rect(a,y(z.hi),right-a,y(z.lo)-y(z.hi),'#ede8ff')+line(a,y(z.lo),right,y(z.lo),purple,1,'4 4')+line(a,y(z.hi),right,y(z.hi),purple,1,'4 4')
+   tag(right-z.title.length*3.4-10,y((z.hi+z.lo)/2),z.title)
+  }
+  for(const g of m.guides.filter(g=>g.known<n)){
+   out+=line(x(g.i),y(g.p),right,y(g.p),purple,1.3,'5 4')
+   over+=dot(g.i,g.p,purple)
+   tag(x(g.i)-25,y(g.p)+(g.p>m.data[g.i].c?-17:17),g.title)
+  }
+  for(const g of m.marks.filter(g=>g.known<n)){
+   const [xx,yy]=tag(x(g.i),y(g.p)+(g.p>=(m.data[g.i].o+m.data[g.i].c)/2?-31:31),g.title,black,'#eef2f9')
+   // A connector from the third FVG candle looks like an extended wick.
+   if(!(id===3&&g.i===m.event))out+=line(x(g.i),y(g.p),xx,yy,gray,1)
+   over+=dot(g.i,g.p,purple)
+  }
+ }
+ if(ex&&selected!==null&&selected>=0&&selected<n){
+  out+=rect(x(selected)-step/2,top,step,bottom-top,'#e6defe',2)
+  over+=dot(selected,m.data[selected].h,black)
+ }
+ out+=line(x(n-1),y(last.c),right,y(last.c),lastColor,1,'3 3')
+ over+=rect(right,y(last.c)-10,w-right-2,20,lastColor,4)+txt((right+w)/2-1,y(last.c)+1,px(last.c),'white','middle',620,small?11:12)
+ data.forEach(({o,c,l,h},idx)=>{
+  let co=c>=o?teal:red,i=idx+first
+  out+=line(x(i),y(h),x(i),y(l),co,Math.max(.9,Math.min(1.45,step*.15)))+rect(x(i)-body/2,y(Math.max(o,c)),body,Math.max(1.55,Math.abs(y(c)-y(o))),co,.55)
+ })
+ el.innerHTML=`<svg width="${w}" height="${h}" role="img" aria-label="XAUUSD candlesticks, ${n-first} visible. Highest ${px(high)}, lowest ${px(low)}.">${out}${over}<g class="coords"></g></svg>`
+ let hover=el.querySelector('.coords'),tip=el.nextElementSibling,idx=ex&&selected>=0&&selected!==null&&selected<n?selected:n-1
+ function report(i,cross=false){
+  const b=m.data[i]
+  const s=`${m.longAt?m.longAt(i):m.at(i)}   O ${px(b.o)}   H ${px(b.h)}   L ${px(b.l)}   C ${px(b.c)}`
+  $('#quote').textContent=s
+  hover.innerHTML=cross?line(x(i),top,x(i),bottom,gray,1,'3 3')+line(0,y(b.c),right,y(b.c),gray,1,'3 3')+dot(i,b.c,black):''
+  if(cross&&small){tip.textContent=m.at(i)+' · '+px(b.c);tip.style.display='block'}else tip.style.display='none'
+ }
+ report(idx)
+ const loc=e=>snap(Math.floor((e.clientX-el.getBoundingClientRect().left-left)/step)+first,first,n-1)
+ el.onpointermove=e=>{if(e.pointerType!=='touch')report(idx=loc(e),true)}
+ el.onpointerleave=()=>{hover.innerHTML='';tip.style.display='none'}
+ el.onclick=e=>{idx=loc(e);if(ex){collapseChart();recordPick(idx)}else report(idx,true)}
+ el.onkeydown=e=>{
+  if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();report(idx=snap(idx+(e.key==='ArrowRight'?1:-1),first,n-1),true)}
+  if(e.key==='Enter'&&ex){collapseChart();recordPick(idx)}
+ }
+}
+
+function labSample(){return custom||tape(2,1,95)}
+function replayPage(){
+ const m=labSample()
+ return `<div class="narrow"><div class="pagetitle"><h1>Gold replay</h1><p>Hide the next move, mark a swing in your notes and step forward one bar at a time.</p></div><div class="card pad">
+ <div class="row between labTop"><h2>${custom?'Your XAUUSD data':'Sample feed'}</h2><div class="row">${custom?'<button class="text" data-action="sample">Use sample</button>':''}<button class="btn" data-action="csv">Open CSV</button><input type="file" id="csvFile" accept=".csv,.txt" hidden></div></div>
+ <p class="secondary" id="csvMessage">${custom?m.data.length+' candles · Original file times · Latest 80 visible':'Simulated 5-minute gold candles · Load your own XAUUSD history for real market replay.'}</p>
+ ${chartFrame(-2,'lab')}
+ <details class="self"><summary>Which files work?</summary><p>Use an XAUUSD chart export with one row per bar, oldest first. Include Time (or Date and Time), Open, High, Low and Close headers. Comma, tab and semicolon separators work. Use decimal points, at least 12 rows and up to 50,000 candles. Quotes round to cents. Numeric Unix timestamps display in UTC.</p><p>Choose one instrument and timeframe. The browser reads the file locally and does not upload or save it. This replay is for your own observations and does not grade imported data.</p></details>
+ <div class="reading"><h2>Before the next candle</h2><p>Which old high or low is still intact? Write down what a wick would mean and what a close would change. Step forward and compare your expectation with the print.</p></div><div class="bottom"><button class="text" data-action="newNote">${icon('pen')}New note</button><a href="#learn/1" class="btn primary">Back to lessons</a></div></div>${footer()}</div>`
+}
+function parseGold(csv){
+ const lines=csv.replace(/^\uFEFF/,'').trim().split(/\r?\n/).filter(l=>l.trim())
+ if(lines.length<13||lines.length>50001)throw Error('Use between 12 and 50,000 bars with a header row.')
+ const sep=[',',';','\t'].sort((a,b)=>lines[0].split(b).length-lines[0].split(a).length)[0]
+ const split=l=>l.split(sep).map(v=>v.trim().replace(/^"|"$/g,''))
+ const keys=split(lines.shift()).map(t=>t.toLowerCase().replace(/[<>]/g,''))
+ const cols=['open','high','low','close'].map(k=>keys.indexOf(k)),t=keys.findIndex(k=>['time','datetime','timestamp','date time'].includes(k)),d=keys.indexOf('date')
+ if(cols.includes(-1)||(t<0&&d<0))throw Error('Include time or date, open, high, low and close column headings.')
+ let times=[],prev=-Infinity
+ const data=lines.map((row,i)=>{
+  const arr=split(row),[o,h,l,c]=cols.map(j=>ticks(arr[j]))
+  if(![o,h,l,c].every(n=>Number.isSafeInteger(n)&&n>0&&n<1e8)||h<Math.max(o,c)||l>Math.min(o,c))throw Error('Check OHLC values on row '+(i+2)+'.')
+  let label=[arr[d],arr[t]].filter(Boolean).join(' ').trim()
+  if(/^\d{10,13}$/.test(label))label=new Date(+label*(label.length===10?1000:1)).toISOString()
+  if(!label||label.length>50)throw Error('Missing or invalid timestamp on row '+(i+2)+'.')
+  let stamp=Date.parse(label.replace(/^(\d{4})\.(\d\d)\.(\d\d)/,'$1-$2-$3'))
+  if(Number.isFinite(stamp)){if(stamp<=prev)throw Error('Sort rows from oldest to newest, without duplicate times.');prev=stamp}
+  times.push(label.replace('T',' ').replace('.000Z',' UTC'))
+  return {o,h,l,c}
+ })
+ return {data,at:i=>times[i].match(/\d\d:\d\d/)?.[0]||'#'+(i+1),longAt:i=>times[i]}
+}
+async function loadGold(file){
+ try{if(file.size>8e6)throw Error('Choose a file smaller than 8 MB.');const m=parseGold(await file.text());if(page!=='replay')return;custom=m;playhead=12;render()}
+ catch(e){if($('#csvMessage'))$('#csvMessage').textContent=e.message}
+}
+
+
+function overview(l){
+ const d=depth[current],m=current===12?null:example(current,0)
+ return `<p class="intro">${l.intro}</p>${chartFrame(current)}
+ <div class="keys">${l.keys.map(([term,descr],i)=>`<div><h3><i class="key${i}"></i>${term}</h3><p>${descr}</p></div>`).join('')}</div>
+ <section class="reading"><h2>${current===12?'Compare similar shapes':'Read the gold example'}</h2><p>${current===12?'Switch between b and B. The lower bulge of b tapers into a thin upper tail. B has a second broad peak above the valley. Try combining adjacent rows to see whether the separation remains clear.':m.read||l.read}</p><div class="tip">${icon('bulb',22)}<span>${l.tip}</span></div></section>
+ <section class="deeper">${[0,2,4].map((j,i)=>`<div><i>${i+1}</i><div><h3>${d[j]}</h3><p>${d[j+1]}</p></div></div>`).join('')}</section>
+ ${[9,10,11].includes(current)?`<div class="blocklinks">${[9,10,11].map((id,i)=>`<a class="${id===current?'active':''}" href="#learn/${id+1}"><b>${lessons[id].name}</b><span>${['Origin of a break','Failed zone, opposite role','Wick beyond a swing'][i]}</span></a>`).join('')}</div>`:''}
+ ${current===5?levelIntro():""}
+ <details class="self"><summary>Test yourself · ${d[6]}</summary><p>${d[7]}</p></details>
+ <div class="bottom"><button class="text" data-action="terms">Related terms</button><a class="btn primary" href="#learn/${current+1}/drill">${icon('practice',18)}Start chart drill</a></div>`
+}
+const drillRevealed=()=>drillFeedback===true
+function recordPick(i){selected=i;drillFeedback=null;refreshBody()}
+function drill(l){
+ const m=exercise(),cand=isTape(current),total=rounds(current),s=lstate()
+ return `<div class="rounds"><strong>Chart ${round+1} of ${total}</strong><div>${Array.from({length:total},(_,i)=>`<button class="${i===round?'now':''}" data-action="round" data-i="${i}">${i+1}${s.drills[i]?' ✓':''}</button>`).join('')}</div></div>
+ <h2 class="question">${m.task}</h2>${chartFrame(current,'drill')}
+ ${cand?`<label class="field candleSelect">Selected candle<select id="candlePick"><option value="">Tap a candle or choose here</option><option value="-1" ${selected===-1?'selected':''}>No qualifying setup</option>${m.data.map(({o,h,c,l},i)=>`<option value="${i}" ${i>=playhead?'hidden':''} ${selected===i?'selected':''}>${m.at(i)} · O ${px(o)} · H ${px(h)} · L ${px(l)} · C ${px(c)}</option>`).join('')}</select></label><button class="text passBtn" data-pick="-1">No qualifying setup</button>`:''}
+ ${drillFeedback===null?'':feedback(drillFeedback,drillFeedback?m.why:m.hint)}
+ <div class="bottom">${drillFeedback===true?`<button class="text" data-action="retryDrill">Try again</button>${s.done?`<a class="btn primary" href="#learn/${current+1}/quiz">Take quiz</a>`:`<button class="btn primary" data-action="round" data-i="${Array.from({length:total},(_,i)=>i).find(i=>!s.drills[i])}">Next chart</button>`}`:`<button class="text" data-action="hint">${icon('bulb',17)}Get a hint</button><button class="btn primary" data-action="checkDrill" ${selected===null?'disabled':''}>Check answer</button>`}</div>`
+}
+function quiz(l){
+ if(q===5){
+  const ready=complete(lstate()),next=nextLesson(current)
+  return `<div class="finish"><div class="medal">${icon('cap',34)}</div><h2>Quiz complete · 5/5</h2><p>${ready?'Lesson complete.':'Finish the remaining charts to complete this lesson.'}</p><div class="row"><button class="btn" data-action="restartQuiz">Retake quiz</button><a class="btn primary" href="${!ready?'#learn/'+(current+1)+'/drill':next!==undefined?'#learn/'+(next+1):'#learn/1'}">${!ready?'Finish drills':next!==undefined?'Next lesson':'Back to lessons'}</a></div></div>`
+ }
+ const [question,options,answer,why]=l.quiz[q],correct=choice===answer
+ return `<div class="row between quizhead"><span>Question ${q+1} of 5</span><span>${lessonScore(lstate())}/5 mastered</span></div>
+ <h2 class="question">${question}</h2><div class="answers">${options.map((o,i)=>`<button data-answer="${i}" ${correct?'disabled':''} class="${choice===i?correct?'correct':'incorrect':''}"><i>${'ABC'[i]}</i>${o}</button>`).join('')}</div>
+ ${choice===null?'':feedback(correct,why)}<div class="bottom"><button class="text" data-action="review">Review lesson</button><button class="btn primary" data-action="nextQ" ${correct?'':'disabled'}>${q===4?'Finish quiz':'Next question'}</button></div>`
+}
+function progress(){
+ popup('My progress',`<div class="totals">${[[doneCount(),13,'Lessons'],[state.lessons.reduce((t,l)=>t+l.drills.filter(Boolean).length,0),43,'Charts'],[state.lessons.reduce((sum,s)=>sum+lessonScore(s),0),65,'Quiz answers']].map(([n,total,title])=>`<div><b>${n} / ${total}</b>${title}</div>`).join('')}</div>
+ <p>Complete every drill and all five questions in a lesson. Retakes keep your best progress.</p>
+ ${order.map(i=>`<a class="progressrow" href="#learn/${i+1}"><b>${lessons[i].name}</b><span>${state.lessons[i].drills.filter(Boolean).length}/${rounds(i)} charts · ${lessonScore(state.lessons[i])}/5 quiz</span></a>`).join('')}
+ <h3>Study data</h3><p>Notes and progress stay in this browser. Import a previous Chartwise backup to carry over notes, bookmarks and matching quiz credit. Gold charts start fresh on an older backup.</p>
+ <div class="row"><button class="btn" data-action="export">Export backup</button><button class="btn" data-action="import">Import backup</button><input type="file" id="backup" accept=".json" hidden></div>`)
+}
+function normalise(s,old=false){
+ const city=zoneList.includes(s.city)?s.city:'Melbourne'
+ const notes=(s.notes||[]).map(n=>{
+  if(!Number.isSafeInteger(n.id)||!Number.isFinite(n.time)||typeof n.title!=='string'||typeof n.body!=='string'||typeof n.link!=='string'||!/^([l](?:[0-9]|1[012])|s[0-9])?$/.test(n.link))throw Error()
+  return {id:n.id,time:n.time,title:n.title,body:n.body,link:n.link.startsWith('s')?'':n.link}
+ })
+ const ls=lessons.map((l,i)=>{
+  const saved=s.lessons?.[i]||{},drills=Array.from({length:rounds(i)},(_,j)=>!old&&!!saved.drills?.[j])
+  return {saved:!!saved.saved,drills,done:drills.every(Boolean),quiz:l.quiz.map((_,j)=>!!saved.quiz?.[j])}
+ })
+ return {city,notes,lessons:ls,last:Number.isInteger(s.last)&&lessons[s.last]?s.last:0}
+}
+async function loadBackup(file){
+ try{
+  if(file.size>8e6)throw Error()
+  const {chartwise,state:s}=JSON.parse(await file.text())
+  if(![1,2].includes(chartwise)||s.lessons.length!==(chartwise===1?9:13)||!Array.isArray(s.notes))throw Error()
+  pendingBackup=normalise(s,chartwise===1)
+  popup('Import backup?',`<p>This will replace current study data with ${s.notes.length} notes and saved progress. ${chartwise===1?'The original notes, bookmarks and matched quiz credit carry over. New gold exercises start fresh.':''}</p><div class="row"><button class="btn" data-action="close">Cancel</button><button class="btn primary" data-action="confirmImport">Replace data</button></div>`)
+ }catch{popup('Cannot read backup','<p>Choose a valid Chartwise JSON backup under 8 MB.</p>')}
+}
+
+const paths={
+ waves:'M2 6q2.5-3 5 0t5 0 5 0 5 0M2 12q2.5-3 5 0t5 0 5 0 5 0M2 18q2.5-3 5 0t5 0 5 0 5 0',
+ up:'M2 18l7-8 5 4 8-10M16 4h6v6',shift:'M3 17l6-10 5 8 7-11M3 21h18M16 4h5v5',
+ gap:'M3 4h6v7H3zM15 13h6v7h-6zM3 15h8m2-6h8',
+ flow:'M4 6h11v3H4zM9 12h12v3H9zM4 18h9v3H4zM4 3v18',
+ profile:'M4 3v18m1-16h7m-7 4h14m-14 4h16m-16 4h11m-11 4h5',
+ grid:'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z',
+ candle:'M6 2v5m0 10v5M3 7h6v10H3zM18 2v3m0 9v6M15 5h6v9h-6z',
+ globe:'M22 12a10 10 0 1 0-20 0 10 10 0 1 0 20 0M2 12h20M12 2c-5 5-5 15 0 20 5-5 5-15 0-20',
+ book:'M12 6c-2-2-6-3-10-2v15c4-1 8 0 10 2 2-2 6-3 10-2V4c-4-1-8 0-10 2v15',
+ practice:'M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M2 12h4m12 0h4M12 2v4m0 12v4M14 12a2 2 0 1 1-4 0 2 2 0 0 1 4 0',
+ clock:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M12 6v6l4 2',
+ notes:'M6 3h13q2 0 2 2v14q0 2-2 2H6q-2 0-2-2V5q0-2 2-2ZM2 8h4m-4 4h4m-4 4h4m4-8h6m-6 4h5',
+ glossary:'M5 21h15V3H6a3 3 0 0 0-3 3v12a3 3 0 0 1 3-3h14M3 18q0 3 3 3M9 12l2.5-6 2.5 6m-4-2h3M17 15v6',
+ down:'M6 9l6 6 6-6',chev:'M9 6l6 6-6 6',
+ quiz:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M9 9a3 3 0 1 1 4.5 2.6Q12 12.5 12 14M12 17h.01',
+ save:'M6 3h12q1 0 1 1v17l-7-5-7 5V4q0-1 1-1Z',pen:'M12 5H5q-2 0-2 2v12q0 2 2 2h12q2 0 2-2v-7M10 11l8-8q1-1 2 0l1 1q1 1 0 2l-8 8-4 1z',
+ expand:'M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5',close:'M6 6l12 12M6 18 18 6',
+ bars:'M4 20v-7m8 7V4m8 16V9',plus:'M5 12h14m-7 7V5',tick:'M5 12l4.5 4.5L19 7',
+ bulb:'M9 18h6m-5 3h4M8 15a7 7 0 1 1 8 0l-1 1H9z',
+ reset:'M4 10a8.5 8.5 0 1 1 1.5 7M4 4v6h6',search:'M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0m-2 6 6 6',
+ pin:'M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0M15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0',
+ download:'M3 16v4h18v-4M12 3v12m-5-5 5 5 5-5',
+ trash:'M3 6h18m-15 0 1 15h10l1-15M9 6V3h6v3M10 10v7m4-7v7',
+ layers:'M2 7l10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5',
+ cap:'M2 8l10-5 10 5-10 5zM6 11v6q6 5 12 0v-6M22 8v8',
+ settings:'M3 7h4m4 0h10M3 17h10m4 0h4M11 7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0M18 17a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0'
+}
+function icon(id,size=19,fill='none'){return `<svg class="icon" aria-hidden="true" width="${size}" height="${size}" viewBox="0 0 24 24" fill="${fill}" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="${paths[id]}"/></svg>`}
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)]
+const app=$('#app'),modal=$('#modal'),storeKey='chartwise-gold-v2'
+const zoneList=['Melbourne','Sydney','Brisbane','Adelaide','Perth','Darwin','Hobart','Canberra']
+const city=()=>state.city
+const zone=()=>`Australia/${city()==='Canberra'?'Sydney':city()}`
+const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))
+let state=normalise({})
+try{const gold=localStorage.getItem(storeKey),legacy=localStorage.getItem('chartwise-au-v1');state=normalise(JSON.parse(gold||legacy||'{}'),!gold)}catch{}
+let page='learn',current=state.last,tab=0,annotated=true,q=0,selected=null,drillFeedback=null,choice=null,when='',timer,failedStorage=false
+const lstate=()=>state.lessons[current]
+const doneCount=()=>state.lessons.filter(item=>complete(item)).length
+const complete=item=>item.done&&item.quiz.filter(Boolean).length===5
+const lessonScore=item=>item.quiz.filter(Boolean).length
+const navs=[['learn','book','Learn'],['replay','bars','Replay'],['sessions','clock','Sessions'],['notes','notes','Notes'],['glossary','glossary','Glossary']]
+function notify(message){const el=$('#toast');el.textContent=message;el.classList.add('show');clearTimeout(timer);timer=setTimeout(()=>el.classList.remove('show'),3000)}
+function save(){try{localStorage.setItem(storeKey,JSON.stringify(state));failedStorage=false;return true}catch{failedStorage=true;notify('Browser storage unavailable. Export a backup to keep your work.');return false}}
+function popup(title,content){
+ modal.innerHTML=`<div class="dialogtitle row between"><h2>${title}</h2><button class="bare" data-action="close" aria-label="Close window">${icon('close',21)}</button></div><div class="inside">${content}</div>`
+ if(!modal.open)modal.showModal()
+}
+function header(){
+ $('#top').innerHTML=`<div class="wrap head"><a class="logo" href="#learn/${current+1}"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MCA0MCI+PHJlY3Qgd2lkdGg9IjQwIiBoZWlnaHQ9IjQwIiBmaWxsPSIjNjc0NmVjIiByeD0iMTIiLz48cGF0aCBkPSJNOSAyN3YtN203LjMgOVYxM203LjQgMTBWMTBNMzEgMjB2LTciIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2Utd2lkdGg9IjMuOSIvPjwvc3ZnPgo=" alt="" width="36" height="36">Chartwise</a>
+ <nav>${navs.map(([url,i,n])=>`<a href="#${url}${url==='learn'?'/'+(current+1):''}" ${page===url?'class="active" aria-current="page"':''}>${icon(i)}${n}</a>`).join('')}</nav>
+ <div class="row controls">
+ <button class="location" data-action="city" title="Choose Australian time zone">${icon('globe',17)}<span>${city()}</span><b id="now">${clock(new Date(),zone())}</b>${icon('down',15)}</button>
+ <span class="sep"></span><button class="settings" data-action="progress" title="Progress and settings" aria-label="Progress and settings">${icon('settings',20)}</button></div></div>`
+}
+function footer(){
+ return `<footer><span>XAUUSD · Simulated study examples. Trading involves risk.</span><button class="text" data-action="sources">Sources & assumptions</button></footer>`
+}
+function outline(){
+ let k=doneCount()
+ return `<aside class="card outline">
+ <button data-action="menu" class="mobilemenu">${icon('layers')}<b>Gold · ICT Foundations</b><span>${k}/13</span>${icon('down',18)}</button>
+ <div class="lessons"><div class="course"><h2>Gold · ICT Foundations</h2>
+ <div class="between row secondary"><span>${k} of 13 lessons complete</span><strong>${Math.round(100*k/13)}%</strong></div><progress max="13" value="${k}" aria-label="Course progress"></progress></div>
+ <div class="items">${order.map(i=>[lessons[i],i]).map(([l,i])=>`<a href="#learn/${i+1}" class="lesson ${i===current?'on':''}" ${i===current?'aria-current="step"':''}>${icon(l.icon,20)}<span>${i===6?'TPO':l.name}</span>${complete(state.lessons[i])?`<i class="pass">${icon('tick',14)}</i>`:i===current?'<i class="present"></i>':state.lessons[i].done||lessonScore(state.lessons[i])?'<i class="half"></i>':'<i class="todo"></i>'}</a>`).join('')}</div>
+ <button class="progressLink" data-action="progress">${icon('bars',18)}My progress ${icon('chev',16)}</button></div></aside>`
+}
+function lessonPanel(){
+ const l=lessons[current],s=lstate(),note=state.notes.find(n=>n.link==='l'+current)
+ return `<article class="card module">
+ <div class="row between modulehead"><div><div class="row meta"><span>LESSON ${two(order.indexOf(current)+1)}</span><i></i>${icon('clock',15)} ${l.min} min</div>
+ <h1>${l.name}${l.abbr?` <span>(${l.abbr})</span>`:''}</h1></div>
+ <div class="row acts"><button class="bare ${s.saved?'violet':''}" data-action="bookmark" title="${s.saved?'Remove bookmark':'Bookmark lesson'}" aria-label="Bookmark lesson" aria-pressed="${s.saved}">${icon('save',21,s.saved?'currentColor':'none')}</button>
+ <button class="btn note" data-action="lessonNote" aria-label="${note?'Edit note':'Add note'}">${icon('pen',16)}<span>${note?'Edit note':'Add note'}</span></button></div></div>
+ <div class="tabs">${[['book','Overview'],['practice','Chart drill'],['quiz','Quiz']].map(([ic,title],i)=>`<a href="#learn/${current+1}${['','/drill','/quiz'][i]}" class="${tab===i?'highlight':''}" ${tab===i?'aria-current="page"':''}>${icon(ic,18)}${title}${i===1&&s.done||i===2&&lessonScore(s)===5?icon('tick',16):''}</a>`).join('')}</div>
+ <div class="body">${tab===0?overview(l):tab===1?drill(l):quiz(l)}</div></article>`
+}
+function feedback(good,why){return `<div class="feedback ${good?'good':'bad'}" role="status"><b>${good?'Correct':'Try again'}</b><p>${why}</p></div>`}
+function refreshBody(){
+ const l=lessons[current]
+ $('.body').innerHTML=tab===1?drill(l):tab===2?quiz(l):overview(l)
+ $('.outline').outerHTML=outline()
+ chartInit()
+}
+function completeCheck(was){
+ save()
+ if(!was&&complete(lstate()))notify(`Lesson complete · ${doneCount()} of 13`)
+}
+function sessions(){
+ return `<div class="narrow"><div class="pagetitle"><h1>Trading sessions</h1><p>Compare the three forex windows in your Australian time zone.</p></div>
+ <section class="card pad"><div class="filters">
+ <label class="field">Australian city${citySelect()}</label><label class="field">Market date<input id="marketdate" type="date" min="2000-01-01" max="2100-12-31" value="${when}"></label>
+ <button class="btn" data-action="today">Today</button></div>
+ <div id="times">${timeDiagram(when,false,true)}</div></section>
+ <div class="card pad below"><h2>How to read these times</h2>
+ <p>Choose the business date in the trading centres. The timeline then shows that day’s sessions in ${city()}. A Friday window can run into Saturday morning here.</p>
+ <p>We use 09:00–18:00 in Tokyo and 08:00–17:00 in both London and New York. These are broad weekday study windows. Specific exchanges, broker schedules, holidays and ICT kill zones can have different hours.</p>
+ <p>The clocks in London, New York and parts of Australia change on different dates. Compare January and July before saving a chart template.</p>
+ <a class="text" href="#learn/9">Study trading sessions</a></div>${footer()}</div>`
+}
+function citySelect(){return `<select id="cityPick">${zoneList.map(c=>`<option ${c===city()?'selected':''}>${c}</option>`).join('')}</select>`}
+function render(){
+ header()
+ app.innerHTML=page==='learn'?`<div class="wrap learn">${outline()}<div class="maincol">${lessonPanel()}${footer()}</div></div>`:page==='sessions'?sessions():page==='replay'?replayPage():page==='notes'?notebook():glossary()
+ chartInit()
+ document.title=(page==='learn'?lessons[current].name:navs.find(n=>n[0]===page)[2])+' • Chartwise'
+}
+function route(){
+ if(modal.open)modal.close()
+ collapseChart()
+ playhead=Infinity;round=0;shapeIndex=0;coarse=false;setupIndex=0;failedRetest=false
+ let [r,id,section]=location.hash.slice(1).split('/')
+ page=navs.some(([k])=>k===r)?r:'learn'
+ if(page==='learn'){
+  current=lessons[+id-1]?+id-1:state.last;state.last=current;save()
+  tab=section==='drill'?1:section==='quiz'?2:0
+  choice=selected=drillFeedback=null;annotated=true
+  q=[0,1,2,3,4].find(i=>!lstate().quiz[i])??5;round=Math.max(0,lstate().drills.findIndex(v=>!v))
+ }
+ if(page==='replay')playhead=12
+ if(page==='glossary')filterTerm=id&&lessons[+id-1]?+id-1:-1
+ render();window.scrollTo(0,0)
+}
+function collapseChart(){
+ const f=$('.fullscreen')
+ if(f){f.classList.remove('fullscreen');document.body.classList.remove('zoomed');f.querySelector('.expand').innerHTML=icon('expand',18);f.querySelector('.expand').setAttribute('aria-label','Expand chart')}
+}
+function actions(a,el){
+ switch(a){
+ case 'rewind':scrub(12);break
+ case 'prevBar':scrub(+$('#scrub').value-1);break
+ case 'nextBar':scrub(+$('#scrub').value+1);break
+ case 'lastBar':scrub(+$('#scrub').max);break
+ case 'csv':$('#csvFile').click();break
+ case 'sample':custom=null;playhead=12;render();break
+ case 'round':round=+el.dataset.i;playhead=Infinity;selected=drillFeedback=null;refreshBody();$('.rounds').scrollIntoView({block:'nearest'});break
+ case 'shape':shapeIndex=+el.dataset.i;setupIndex=0;failedRetest=false;updateStudy(el);break
+ case 'setupView':setupIndex=+el.dataset.i;failedRetest=false;updateStudy(el);break
+ case 'outcome':failedRetest=!!+el.dataset.i;updateStudy(el);break
+ case 'coarse':coarse=!coarse;updateStudy(el);break
+ case 'menu':$('.outline').classList.toggle('opened');break
+ case 'progress':progress();break
+ case 'close':modal.close();break
+ case 'city':popup('Local time',`<label class="field">Australian city${citySelect()}</label><p>The session charts use this city’s local time, including daylight saving.</p><button class="btn primary" data-action="close">Done</button>`);break
+ case 'sources':popup('Sources & assumptions',`<p>The built-in gold examples use simulated prices, execution counts. Imported CSV data stays on this device. Gold prices are USD per troy ounce. These learning conventions vary between educators. These drills practise recognition. They do not predict returns. Real trades involve fees, spread and slippage. A stop may fill at a worse price, and leverage can increase losses.</p><p>ICT stands for Inner Circle Trader. Different educators use different rules. Here, a break needs a close beyond the key swing and a sweep needs a close back inside. Order flow and profile tools complement these chart concepts.</p>${sources.map(([t,url])=>`<a class="source" href="${url}" target="_blank" rel="noopener noreferrer">${t}</a>`).join('')}`);break
+ case 'bookmark':lstate().saved=!lstate().saved;save();render();if(!failedStorage)notify(lstate().saved?'Lesson saved in Notes':'Bookmark removed');break
+ case 'annotate':annotated=!annotated;el.setAttribute('aria-checked',annotated);if($('.plot'))draw($('.plot'));else $('.stage').innerHTML=profile(current,false,annotated);break
+ case 'expand':{
+  const frame=el.closest('.chartbox')
+  if(frame.classList.contains('fullscreen'))collapseChart()
+  else{frame.classList.add('fullscreen');document.body.classList.add('zoomed');el.innerHTML=icon('close',22);el.setAttribute('aria-label','Close expanded chart');el.focus()}
+  break}
+ case 'hint':popup('Chart hint',`<p>${exercise().hint}</p><button class="btn primary" data-action="close">Try it</button>`);break
+ case 'checkDrill':{
+  const was=complete(lstate());drillFeedback=selected===exercise().target
+  if(drillFeedback){playhead=Infinity;lstate().drills[round]=true;lstate().done=lstate().drills.every(Boolean)}
+  completeCheck(was);render();$('.feedback').scrollIntoView({block:'nearest'});break}
+ case 'retryDrill':selected=drillFeedback=null;refreshBody();break
+ case 'restartQuiz':choice=null;q=0;refreshBody();break
+ case 'review':location.hash='learn/'+(current+1);break
+ case 'nextQ':choice=null;q++;render();window.scrollTo(0,0);break
+ case 'terms':location.hash='glossary/'+(current+1);break
+ case 'today':when=dayString(Date.now(),zone());render();break
+ default:noteAction(a,el)
+ }
+}
+function start(){
+ when=dayString(Date.now(),zone())
+ window.addEventListener('hashchange',route)
+ document.addEventListener('click',e=>{
+  let t=e.target.closest('button,a,[data-pick]')
+  if(!t)return
+  if(t.matches('a[href^="#"]')){if(modal.open)modal.close();if(t.hash===location.hash){e.preventDefault();route()}return}
+  const a=t.dataset
+  if(a.pick!==undefined){collapseChart();recordPick(+a.pick)}
+  else if(a.answer!==undefined){
+   choice=+a.answer;let was=complete(lstate())
+   if(choice===lessons[current].quiz[q][2])lstate().quiz[q]=true
+   completeCheck(was);refreshBody();$('.feedback').scrollIntoView({block:'nearest'})
+  }else if(a.action)actions(a.action,t)
+ })
+ document.addEventListener('change',e=>{
+  const t=e.target
+  if(t.id==='cityPick'){state.city=t.value;save();render()}
+  if(t.id==='marketdate'&&t.value&&t.validity.valid){when=t.value;$('#times').innerHTML=timeDiagram(when,false,true)}
+  if(t.id==='candlePick')recordPick(t.value===''?null:+t.value)
+  if(t.id==='csvFile'&&t.files.length)loadGold(t.files[0]);if(t.id==='backup'&&t.files.length)loadBackup(t.files[0])
+ })
+ document.addEventListener('input',e=>{const t=e.target;if(t.id==='scrub')scrub(+t.value);else noteInput(t)})
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!modal.open)collapseChart()})
+ modal.addEventListener('click',e=>{if(e.target===modal){const r=modal.getBoundingClientRect();if(e.clientX<r.left||e.clientY<r.top||e.clientY>r.bottom||e.clientX>r.right)modal.close()}})
+ setInterval(()=>{if($('#now'))$('#now').textContent=clock(Date.now(),zone())},10000)
+ route()
+}
+
+const terms=[
+ [0,'Liquidity','How easily something can be bought or sold with little impact on its price. ICT charts also use this word for areas where orders might cluster.'],
+ [0,'Buy-side liquidity (BSL)','Potential buy orders above highs. They can include stops from short positions.'],
+ [0,'Sell-side liquidity (SSL)','Potential sell orders below lows. They can include stops from long positions.'],
+ [0,'Sweep','Price moves past a visible high or low and closes back inside it under our practice rule.'],
+ [0,'Equal highs / equal lows','Two or more peaks or troughs near the same price. Traders may mark these as possible stop areas.'],
+ [0,'Wick','The thin line showing how far price travelled outside a candle’s body.'],
+ [0,'OHLC','Open, high, low and close. These four prices describe one candle.'],
+ [0,'ICT','Inner Circle Trader. A set of ways to describe price action, liquidity and time. The lessons use specific rules so you can practise consistently.'],
+ [1,'BOS · Break of Structure','A close beyond a key swing in the direction of the current trend.'],
+ [1,'Swing high / swing low','A local peak or trough with lower highs or higher lows on either side.'],
+ [1,'Higher high (HH)','A peak above the previous peak. A lower high (LH) is below the previous peak.'],
+ [1,'Higher low (HL)','A trough above the previous trough. A lower low (LL) sits below the previous trough.'],
+ [2,'CHoCH · Change of Character','The first close through a key swing against the established trend. It warns that the previous pattern has changed.'],
+ [2,'Bullish / bearish','Bullish describes an upward direction or expectation. Bearish describes a downward one.'],
+ [3,'FVG · Fair Value Gap','A three-candle pattern where the first and third wick ranges do not overlap.'],
+ [3,'Displacement','A fast, decisive price move, often visible as a large candle body compared with nearby candles.'],
+ [3,'Retracement','A move back through part of an earlier rise or fall.'],
+ [4,'Order flow','The way executed buying and selling activity develops at different prices.'],
+ [4,'Bid / ask','The bid is the highest available buying price. The ask is the lowest available selling price. The difference is the spread.'],
+ [4,'Delta','Ask-traded volume minus bid-traded volume in these exercises. A positive value indicates more volume traded at the ask.'],
+ [4,'Footprint','A view of the trades within a candle, split by price. Here it shows volume executed at the bid and the ask.'],
+ [4,'Absorption','Resting orders meet aggressive orders with relatively little price movement. A possible explanation for high volume near a level.'],
+ [5,'Volume profile','Horizontal bars showing traded volume by price across a chosen period.'],
+ [5,'POC · Point of control','The price row with the most volume on a volume profile, or the most blocks on a TPO profile.'],
+ [5,'Value area (VA)','A band containing a chosen share of activity, often about 70%. The method depends on the chart settings.'],
+ [5,'VAH · Value area high','The highest included price row in the value area.'],
+ [5,'VAL · Value area low','The lowest included price row in the value area.'],
+ [5,'HVN / LVN','High and low volume nodes. Wider areas show relatively heavy trading and narrow areas show relatively light trading.'],
+ [6,'TPO · Time Price Opportunity','One mark for each time block that visited a price. A common block size is 30 minutes.'],
+ [6,'Initial balance','The range formed by the first few time blocks of a profile, often the first hour.'],
+ [6,'Single print','A price row visited in just one time block of a TPO profile.'],
+ [7,'CRT · Candle Range Theory','A model that uses the full range of a completed candle, then checks for a sweep and close back inside.'],
+ [7,'Midpoint','The price halfway between a high and a low. Add the two prices and divide by two.'],
+ [8,'Session overlap','A time when two trading centres are both within their normal study windows.'],
+ [8,'Daylight saving (DST)','A seasonal clock change. Its dates differ across regions, so a session can shift in your local time.'],
+ [8,'Kill zone','A shorter time window that some ICT traders study within a broader session. Definitions vary. Check the reference time zone.'],
+ [0,'XAUUSD','Gold quoted in US dollars per troy ounce. A move from 3310.20 to 3311.20 is one dollar per ounce.'],
+ [9,'Order block (OB)','Here, the final opposing candle before a decisive close through a swing. Use its full high and low.'],
+ [9,'Mitigation','A return to an earlier price zone. Whether resting interest remains is unknown.'],
+ [10,'Breaker block (BB)','A failed order block considered from the opposite side following a close through its far boundary.'],
+ [11,'Rejection block (RB)','The wick zone formed by a rejected excursion beyond a swing.'],
+ [9,'PD array','An ICT price reference such as a gap or block. A level alone does not confirm a trade.'],
+ [3,'Consequent encroachment','ICT term often used for the midpoint of a gap.'],
+ [4,'Tick volume','Number of price updates during a period. This differs from executed trade volume.'],
+ [5,'Acceptance','Activity continues to build near a price over time. One isolated wick provides little evidence.'],
+ [12,'D profile','Balanced distribution with one central concentration.'],
+ [12,'P profile','One upper concentration and a thinner lower tail.'],
+ [12,'Lowercase b profile','One lower concentration and a thinner upper tail.'],
+ [12,'Uppercase B profile','Double distribution with a low-volume valley separating two broad peaks.'],
+ [12,'Thin or I profile','Relatively little activity per price over an extended range. Check the scale and time sequence.'],
+ [12,'Multi-distribution','Three or more material concentrations in the selected range.'],
+ [12,'Mixed profile','An irregular distribution that does not fit a clear shape.'],
+].sort((a,b)=>a[1].localeCompare(b[1]))
+let filterTerm=-1,editing=null,pendingBackup=null
+function glossary(){
+ return `<div class="narrow"><div class="pagetitle"><h1>Glossary</h1><p>Look up a trading term and jump to its worked example.</p></div>
+ <div class="filters"><label class="search">${icon('search')}<input id="termSearch" placeholder="Search ${terms.length} terms" type="search" aria-label="Search glossary"></label><select id="termsFilter" aria-label="Filter by lesson"><option value="-1">All topics</option>${[...lessons.map(l=>l.name)].map((n,i)=>`<option value="${i}" ${i===filterTerm?'selected':''}>${n}</option>`).join('')}</select></div>
+ <div class="card definitions" id="definitions">${termList('')}</div>${footer()}</div>`
+}
+function termList(query){
+ return terms.filter(([i,name,description])=>(filterTerm===-1||filterTerm===i)&&(name+' '+description).toLowerCase().includes(query.trim().toLowerCase())).map(([i,name,d])=>`<div class="definition"><h3>${name}</h3><p>${d}</p><a class="text" href="${'#learn/'+(i+1)}">${icon('book',16)}${lessons[i].name}</a></div>`).join('')||'<p class="empty">No matches. Try another term or select all topics.</p>'
+}
+function notebook(){
+ let saved=state.lessons.map((s,i)=>s.saved?`<a class="btn" href="#learn/${i+1}">${icon('save',16,'currentColor')}${lessons[i].name}</a>`:'').join('')
+ return `<div class="narrow"><div class="pagetitle row between"><h1>Notes</h1><button class="btn primary" data-action="newNote">${icon('plus')}New note</button></div>
+ ${saved?`<h2>Bookmarked lessons</h2><div class="bookmarks">${saved}</div>`:''}
+ <label class="search">${icon('search')}<input type="search" aria-label="Search notes" placeholder="Search notes" id="noteSearch"></label>
+ <div id="entries">${entries('')}</div><p class="secondary">Saved in this browser. Use My progress to export a backup.</p>${footer()}</div>`
+}
+function entries(query){
+ let filtered=state.notes.filter(n=>(n.title+' '+n.body).toLowerCase().includes(query.toLowerCase())).sort((a,b)=>b.time-a.time)
+ return filtered.map(n=>`<div class="card entry">
+ <div class="row between"><h3>${esc(n.title||'Untitled note')}</h3><button class="bare" data-action="openNote" data-id="${n.id}" aria-label="Edit note">${icon('pen')}</button></div>
+ <p>${esc(n.body)}</p>
+ <div class="row between"><span class="secondary">${new Date(n.time).toLocaleDateString('en-AU',{day:'numeric',month:'short',year:'numeric'})}</span>
+ ${n.link?`<a class="text" href="#${'learn'}/${+n.link.slice(1)+1}">${lessons[+n.link.slice(1)].name}</a>`:''}</div></div>`).join('')||`<div class="card empty">${icon('notes',30)}<h2>${state.notes.length?'No matches':'Your notebook is empty'}</h2><p>${state.notes.length?'Try a different search.':'Add a note from a lesson or write down a question to revisit.'}</p></div>`
+}
+function editor(link='',id=null){
+ const n=state.notes.find(n=>id?n.id===id:link&&n.link===link)
+ editing=n||{id:Date.now(),link,title:link?(lessons[current].name):'',body:'',time:Date.now()}
+ popup(n?'Edit note':'New note',`<label class="field">Title<input id="noteTitle" maxlength="120" value="${esc(editing.title)}" placeholder="Note title"></label>
+ <label class="field">Notes<textarea id="noteBody" maxlength="30000" placeholder="What did you spot? What would you look for next time?">${esc(editing.body)}</textarea></label>
+ <div class="row between"><span id="saveState" class="secondary">Autosaves in this browser</span><div class="row"><button class="bare" data-action="deleteNote" aria-label="Delete note">${icon('trash')}</button><button class="btn primary" data-action="close">Done</button></div></div>`)
+ $('#noteBody').focus()
+}
+function noteInput(t){
+ if(t.id==='noteTitle'||t.id==='noteBody'){
+  editing.title=$('#noteTitle').value;editing.body=$('#noteBody').value;editing.time=Date.now()
+  if(!state.notes.includes(editing))state.notes.push(editing)
+  $('#saveState').textContent=save()?'Saved in this browser':'Unable to save'
+ }else if(t.id==='termSearch'||t.id==='termsFilter'){filterTerm=+$('#termsFilter').value;$('#definitions').innerHTML=termList($('#termSearch').value)}
+ else if(t.id==='noteSearch')$('#entries').innerHTML=entries(t.value)
+}
+function noteAction(a,el){
+ switch(a){
+  case 'newNote':editor();break
+  case 'lessonNote':editor('l'+current);break
+  case 'openNote':editor('',+el.dataset.id);break
+  case 'deleteNote':popup('Delete this note?',`<p>This removes the note from this browser.</p><div class="row"><button class="btn" data-action="cancelDelete">Cancel</button><button class="btn primary" data-action="confirmDelete">Delete note</button></div>`);break
+  case 'cancelDelete':editor(editing.link,editing.id);break
+  case 'confirmDelete':state.notes=state.notes.filter(n=>n.id!==editing.id);save();modal.close();break
+  case 'export':{
+   const url=URL.createObjectURL(new Blob([JSON.stringify({chartwise:2,state},null,2)],{type:'application/json'}))
+   const a=document.createElement('a');a.href=url;a.download=`chartwise-${dayString(Date.now(),zone())}.json`;a.click();setTimeout(()=>URL.revokeObjectURL(url),3000);break}
+  case 'import':$('#backup').click();break
+  case 'confirmImport':state=pendingBackup;pendingBackup=null;current=state.last;save();modal.close();route();break
+  default:return false
+ }
+ return true
+}
+modal.addEventListener('close',()=>{
+ if(!editing)return
+ editing=null
+ if(page==='notes')render()
+ if(page==='learn'){
+  let linked=state.notes.some(n=>n.link===('l'+current))
+  const label=linked?'Edit note':'Add note'
+  if($('.note span')){$('.note span').textContent=label;$('.note').setAttribute('aria-label',label)}
+ }
+})
+
+start()
+</script></body></html>
