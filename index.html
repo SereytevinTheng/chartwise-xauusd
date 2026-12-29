@@ -4,9 +4,9 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chartwise • XAUUSD</title>
 <meta name="description" content="Learn how to read market structure, practise on simulated charts and plan around Australian session times.">
-<meta name="theme-color" content="#ffffff">
-<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MCA0MCI+PHJlY3Qgd2lkdGg9IjQwIiBoZWlnaHQ9IjQwIiBmaWxsPSIjNjc0NmVjIiByeD0iMTIiLz48cGF0aCBkPSJNOSAyN3YtN203LjMgOVYxM203LjQgMTBWMTBNMzEgMjB2LTciIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2Utd2lkdGg9IjMuOSIvPjwvc3ZnPgo=" type="image/svg+xml">
-<style>:root{--ink:#151a2d;--muted:#657087;--purple:#6644e9;--wash:#f0edff;--line:#e2e5ee;--bg:#f6f7fb;--green:#079d89;--shadow:0 2px 4px rgba(30,32,66,.025);color:var(--ink);font:16px/1.54 "Inter","Segoe UI Variable Text","Segoe UI",system-ui,sans-serif;letter-spacing:-.012em;background:var(--bg)}
+<meta name="theme-color" content="#102f2c">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MCA0MCI+PHBhdGggZmlsbD0iI2UzYjU2MiIgZD0iTTEgMzEgMTIgMTJoN0w4IDMxem0xMCAwTDI2IDVoN0wxOCAzMXptMTAgMCAxMC0xNyA0IDctNiAxMHoiLz48L3N2Zz4=" type="image/svg+xml">
+<style>:root{--ink:#151a2d;--muted:#657087;--purple:#125d50;--wash:#e5efe9;--line:#e2e5ee;--bg:#f6f7fb;--green:#079d89;--shadow:0 2px 4px rgba(30,32,66,.025);color:var(--ink);font:16px/1.54 "Inter","Segoe UI Variable Text","Segoe UI",system-ui,sans-serif;letter-spacing:-.012em;background:var(--bg)}
 *{box-sizing:border-box}
 body,h1,h2,h3,p{margin:0}
 button,select,input,textarea{font:inherit;color:inherit;letter-spacing:inherit}
@@ -14,7 +14,7 @@ button,a,input,textarea,select{-webkit-tap-highlight-color:transparent}
 a,button{text-decoration:none;color:inherit;cursor:pointer}
 button{padding:0;background:none;border:none}
 button:disabled{cursor:default}
-:focus-visible{outline:3px solid #9f8af8;outline-offset:3px}
+:focus-visible{outline:3px solid #72a397;outline-offset:3px}
 svg,img{display:block}
 .icon,.pair{flex-shrink:0}
 h1,h2,h3,.logo{letter-spacing:-.034em;line-height:1.25;font-weight:690}
@@ -61,7 +61,7 @@ progress::-moz-progress-bar{background:var(--purple)}
 .todo{border:1.5px dashed #bbc2d2}
 .present{border:1.7px solid var(--purple);position:relative}
 .present:before{content:"";position:absolute;inset:3px;background:var(--purple);border-radius:50%}
-.half{border:1.5px solid var(--purple);background:linear-gradient(90deg,#af9cf8 50%,#fff 50%)}
+.half{border:1.5px solid var(--purple);background:linear-gradient(90deg,#72a397 50%,#fff 50%)}
 .pass{display:grid;place-items:center;background:var(--green)}
 .pass svg{color:white!important;stroke-width:2.8}
 .progressLink{width:100%;border-top:1px solid var(--line);border-radius:0;min-height:64px;padding-inline:25px;font-size:.93rem;font-weight:590}
@@ -78,10 +78,10 @@ progress::-moz-progress-bar{background:var(--purple)}
 .btn,.text{font-size:.915rem;font-weight:590;justify-content:center;gap:8px;line-height:1.35}
 .btn{padding:11px 17px;border:1px solid #dbdfea;background:white;border-radius:10px;box-shadow:0 1px 2px #14163408;min-height:42px;color:#39445a;transition:background .15s,border .15s}
 .btn.note{font-size:.885rem;padding:9px 14px;min-height:38px;white-space:nowrap}
-.btn:hover{background:#f8f7ff;border-color:#b8aaf5;color:var(--purple)}
+.btn:hover{background:#e5efe9;border-color:#72a397;color:var(--purple)}
 .btn.primary{background:var(--purple);color:white;border-color:var(--purple)}
-.btn.primary:hover{background:#5836cf}
-.btn.primary:disabled{background:#b8adea;border-color:#b8adea}
+.btn.primary:hover{background:#0c463c}
+.btn.primary:disabled{background:#72a397;border-color:#72a397}
 .text:hover,.source:hover{text-decoration:underline}
 .tabs{gap:32px;border-bottom:1px solid var(--line);margin:16px 0 21px}
 .tabs a{font-size:.95rem;font-weight:575;position:relative;gap:8px;color:#657086;padding:11px 1px 14px;white-space:nowrap}
@@ -116,7 +116,7 @@ progress::-moz-progress-bar{background:var(--purple)}
 .keys p{font-size:1rem;line-height:1.59;color:#576277}
 .reading,.bottom{border-top:1px solid var(--line);padding-top:24px}
 .tip,.feedback,.risk{padding:16px 18px;border-radius:11px;line-height:1.6;margin-top:19px}
-.tip{background:#f5f3ff;display:flex;gap:11px;color:#4c4471}
+.tip{background:#e5efe9;display:flex;gap:11px;color:#4c4471}
 .tip svg{color:var(--purple);margin-top:2px}
 .bottom{margin-top:27px}
 footer{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:20px 3px 35px;font-size:.818rem;color:var(--muted)}
@@ -148,16 +148,16 @@ select{appearance:none;cursor:pointer;background-image:url("data:image/svg+xml,%
 .hrow:first-child{font-size:.875rem;color:var(--muted)}
 .hrow>:last-child{text-align:right}
 .hrow b{font-weight:525}
-.hrow.va{background:#f5f3ff}
+.hrow.va{background:#e5efe9}
 .hrow.peak{background:#e8e2ff;color:var(--purple)}
 .bid,.ask{padding:4px 13px;background:linear-gradient(90deg,#d4f6ed var(--w),transparent var(--w))}
 .bid{text-align:right;background:linear-gradient(-90deg,#fce0e1 var(--w),transparent var(--w))}
-.volume{display:block;height:21px;background:#ac9bee;border-radius:0 4px 4px 0}
+.volume{display:block;height:21px;background:#72a397;border-radius:0 4px 4px 0}
 .peak .volume{background:var(--purple)}
 .letters{display:flex;gap:3px}
-.letters i{display:grid;place-items:center;width:min(15%,37px);border-radius:4px;font-style:normal;font-weight:600;background:#eae7f9;color:#6351af}
+.letters i{display:grid;place-items:center;width:min(15%,37px);border-radius:4px;font-style:normal;font-weight:600;background:#e3ede6;color:#125d50}
 .peak .letters i{background:var(--purple);color:white}
-.interactive button:hover,.interactive button.selected{background:#f2f0ff;box-shadow:0 0 0 2px #947cea inset}
+.interactive button:hover,.interactive button.selected{background:#e5efe9;box-shadow:0 0 0 2px #72a397 inset}
 .narrow{max-width:975px;width:90%;margin:auto}
 .pagetitle{margin:38px 0 26px}
 .pagetitle p{margin-top:8px}
@@ -175,7 +175,7 @@ small{font-size:.765rem;color:var(--muted)}
 .rail div{background:#159bb8;border-radius:5px;position:absolute;height:100%}
 .m1 .rail div{background:var(--purple)}
 .m2 .rail div{background:var(--green)}
-.overlap{display:flex;gap:12px;justify-content:space-between;background:var(--wash);padding:14px 16px;border-radius:9px;color:#4e35a7;margin-top:19px;flex-wrap:wrap}
+.overlap{display:flex;gap:12px;justify-content:space-between;background:var(--wash);padding:14px 16px;border-radius:9px;color:#125d50;margin-top:19px;flex-wrap:wrap}
 .timeline .secondary,.hist .secondary{margin-top:15px}
 .below{margin-top:20px}
 .below .text,.definition .text{display:inline-flex;margin-top:13px}
@@ -306,7 +306,7 @@ body:has(dialog[open]){overflow:hidden}
 .replay [data-action=prevBar] svg{transform:rotate(180deg)}
 .replay output{font-variant-numeric:tabular-nums}
 .rounds{justify-content:space-between;color:#58627b;font-size:.9rem}
-.rounds button.now,.shapeButtons button[aria-pressed=true],.answerPick.selected{color:var(--purple);background:var(--wash);border-color:#987eee}
+.rounds button.now,.shapeButtons button[aria-pressed=true],.answerPick.selected{color:var(--purple);background:var(--wash);border-color:#72a397}
 .passBtn{margin-top:12px}
 .deeper{margin:25px 0}.deeper>div{border-top:1px solid var(--line);display:flex;gap:13px;padding:18px 0 6px;margin-top:15px}
 .deeper i{font-size:.86rem;font-style:normal;font-weight:650;color:var(--purple);background:var(--wash);padding:3px 8px;align-self:flex-start;border-radius:6px}
@@ -314,11 +314,11 @@ body:has(dialog[open]){overflow:hidden}
 .self{background:#f4f7fa;border-radius:12px;padding:15px 18px;margin:20px 0}
 .self summary{font-weight:600;cursor:pointer;color:#354460}
 .blocklinks{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.blocklinks a{display:grid;gap:4px;padding:12px;border:1px solid var(--line);border-radius:10px;font-size:.91rem}
-.blocklinks span{font-size:.84rem;color:#596580}.blocklinks a.active{border-color:#ae9cf2;background:#f6f3ff}
+.blocklinks span{font-size:.84rem;color:#596580}.blocklinks a.active{border-color:#72a397;background:#e5efe9}
 .explore{padding:20px}.shapeButtons{padding-bottom:17px}
 .shapeSplit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:24px}
 .shapeSplit h3,.shapeSplit .btn,.explore>.secondary{margin-top:16px}.shapeAnswers{display:grid;gap:6px}.answerPick{text-align:left}
-.distribution>div{display:grid;grid-template-columns:57px 1fr 30px;align-items:center;gap:7px;font-variant-numeric:tabular-nums;font-size:.82rem;color:#536079;min-height:21px}.distribution i,.distribution em{display:block;height:15px;border-radius:0 4px 4px 0;background:#f3f5fa}.distribution em{background:#8870e9}.distribution small{text-align:right}
+.distribution>div{display:grid;grid-template-columns:57px 1fr 30px;align-items:center;gap:7px;font-variant-numeric:tabular-nums;font-size:.82rem;color:#536079;min-height:21px}.distribution i,.distribution em{display:block;height:15px;border-radius:0 4px 4px 0;background:#f3f5fa}.distribution em{background:#72a397}.distribution small{text-align:right}
 .planGrid{display:grid;gap:16px;margin:20px 0}.planGrid select{width:100%;white-space:normal}.planGrid small{font-size:.88rem}.planGrid textarea{min-height:90px}.reason{margin:13px 0;border-top:1px solid #d8dfec;padding-top:8px}.reason p{margin-top:2px}.labTop{flex-wrap:wrap}#csvMessage{margin:10px 0 20px}.review .text{justify-content:flex-start;margin:14px 0}
 .chartbox.fullscreen .stage{min-height:100px}.letters i{min-width:0}.letters{gap:2px}
 @media(max-width:700px){.shapeSplit,.blocklinks{grid-template-columns:1fr}.explore{padding:12px}.replay{gap:4px;padding:7px}.replay button{font-size:.77rem;padding:6px}.replay output{font-size:.74rem}.replay input{min-width:20px;width:30px}.tapeInfo{font-size:.76rem;padding:8px;gap:4px}.rounds>div{gap:4px}.rounds button{padding:6px 8px}.hrow{grid-template-columns:63px minmax(0,1fr) 39px}.flow .hrow{grid-template-columns:61px 1fr 1fr 40px}.letters i{font-size:.74rem}.progressrow span{font-size:.75rem}.labTop h2{font-size:1rem}}
@@ -330,8 +330,8 @@ body:has(dialog[open]){overflow:hidden}
 .goldStudy .shapeIntro{margin:6px 0 16px}
 .testButtons,.testHead,.testCaption,.mapLegend{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
 .testButtons button{border:1px solid #dce0eb;border-radius:8px;padding:8px 12px;color:#49556c;font-size:.89rem;line-height:1.35;background:white;font-weight:550}
-.testButtons button:hover{background:#f5f3ff}
-.testButtons button[aria-pressed=true]{color:#5631c7;background:#f0ecff;border-color:#997eef;font-weight:630}
+.testButtons button:hover{background:#e5efe9}
+.testButtons button[aria-pressed=true]{color:#125d50;background:#e5efe9;border-color:#72a397;font-weight:630}
 .testButtons.scenarios{padding:0 0 17px}
 .testGrid{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);align-items:center;gap:22px}
 .testGrid>*{min-width:0}
@@ -340,16 +340,16 @@ body:has(dialog[open]){overflow:hidden}
 .nodeHead{color:#63728a;font-size:.76rem;border-bottom:1px solid var(--line);padding-bottom:6px}
 .nodeRow i,.nodeRow em{display:block;background:#ecf0f5;height:13px;border-radius:0 3px 3px 0}
 .nodeRow em{background:#a1afd0}
-.nodeRow b{font-size:.75rem;color:#6147ad;overflow-wrap:anywhere}
+.nodeRow b{font-size:.75rem;color:#125d50;overflow-wrap:anywhere}
 .nodeRow>span:nth-child(3){text-align:right}
-.nodeRow.inValue{background:#f4f1ff}
-.nodeRow.inValue em{background:#9278e8}
-.nodeRow.peakRow em{background:#6644e9}
+.nodeRow.inValue{background:#e5efe9}
+.nodeRow.inValue em{background:#72a397}
+.nodeRow.peakRow em{background:#125d50}
 .nodeRow.focusRow{background:#fff2d8;box-shadow:inset 3px 0 #d3952b}
 .nodeRow.focusRow b{color:#80510e}
 .nodeRow.focusRow em{background:#d3952b}
 .mapLegend{gap:12px;color:#535f76;font-size:.78rem;margin-top:9px}
-.mapLegend span:before{content:"";display:inline-block;width:10px;height:10px;background:#9278e8;border-radius:2px;margin-right:5px}
+.mapLegend span:before{content:"";display:inline-block;width:10px;height:10px;background:#72a397;border-radius:2px;margin-right:5px}
 .mapLegend span+span:before{background:#d3952b}
 .testCopy p{margin:5px 0 12px;line-height:1.55}
 .testCopy .secondary{font-size:.82rem;margin-bottom:0}
@@ -366,9 +366,82 @@ body:has(dialog[open]){overflow:hidden}
 .goldStudy .self{margin:17px 0 0}
 .edgeTable{display:grid;grid-template-columns:auto 1fr 1fr;gap:1px;margin:15px 0;background:#e4e7ef;border:1px solid #e4e7ef;border-radius:9px;overflow:hidden;font-size:.91rem}
 .edgeTable>*{background:white;padding:11px;color:#444e63}
-.edgeTable b{background:#f6f5fc;color:#4b3d7f}
+.edgeTable b{background:#f1f3ed;color:#125d50}
 @container(max-width:650px){.testGrid{grid-template-columns:1fr;gap:17px}.testDiagram{max-width:460px;width:100%;margin:auto}.testGuide{margin-top:15px}}
 @media(max-width:700px){.testGrid{grid-template-columns:1fr;gap:14px}.edgeTable{font-size:.8rem}.edgeTable>*{padding:8px 5px}.testButtons button{font-size:.84rem;padding:7px 9px}.nodeHead,.nodeRow{grid-template-columns:55px minmax(22px,1fr) 30px 70px;gap:4px;font-size:.78rem}.testHead h3{font-size:1.08rem}}
+
+</style>
+<style>
+/* Chartwise — reading and chart surfaces */
+:root{--ink:#142e2b;--muted:#586964;--line:#d6d9cf;--bg:#f9f8f3;--wash:#e3ede6;--shadow:none;--display:Georgia,"Times New Roman",serif;--digits:Consolas,"Courier New",monospace;--brass:#865918}
+#top{background:#102f2c;border:none;color:#fffdf4}
+.logo{font:700 1.82rem/1 var(--display);letter-spacing:-.055em;gap:6px}
+.head nav a,.head .location,.head .settings{color:#c8d8d2;background:none}
+.head nav a:hover,.head nav a.active,.head button:hover,.head #now{color:white}
+.head nav a.active:after{background:#e3b562;height:2px}
+.head .sep{background:#47615b}
+#now{font-family:var(--digits)}
+.card,.btn,.bare,select,textarea,input,.feedback,.risk,.self,.shapeButtons button,.blocklinks a,dialog{border-radius:5px;box-shadow:none}
+.card.module,.card.outline{background:transparent;border:0;border-radius:0;padding:0}
+.course{padding:0 0 16px;border:0}
+.course h2{font:normal 1.8rem/1.2 var(--display);letter-spacing:-.045em;margin-bottom:9px}
+.course progress{height:4px;display:block;margin-top:10px}
+.items{gap:0;padding:0 0 14px}
+.chapter,.meta span{font:600 .71rem/1.4 "Segoe UI",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--brass)}
+.chapter{padding:15px 0 6px}
+.lesson{border-radius:0;min-height:36px;font-size:.91rem;padding:7px 8px;gap:12px;color:#31433e;border-left:2px solid transparent}
+.lesson small{font:13px var(--digits);color:#697872}
+.lesson.on,.lesson:hover{background:var(--wash);border-color:var(--purple)}
+.lesson.on small{color:var(--purple)}
+.lesson .todo,.lesson .present{display:none}
+.progressLink{padding:12px 0;border-radius:0;color:var(--purple)}
+h1,.module h1{font:normal clamp(2.45rem,4.2vw,4.1rem)/1.06 var(--display);letter-spacing:-.055em}
+.module h1 span{font-size:.65em}
+.modulehead{align-items:center}
+.acts .note{background:transparent;border-color:#bdc9c0}
+.tabs{gap:28px;margin:13px 0 19px;border-color:#bdc7bc}
+.tabs a{padding:10px 0 12px;color:var(--muted);font-weight:500}
+.tabs .highlight{font-weight:650}
+.tabs .highlight:after{height:2px}
+.intro,.keys p,.reading p,.deeper p{color:#364540;line-height:1.65}
+.chartbox{border:1px solid #c8d1c9;border-radius:5px}
+.chartbar{background:#f1f3ed;border-color:var(--line);min-height:48px;padding-block:7px}
+.chartbar b,.tapeInfo,.tf{font-family:var(--digits)}
+.chartbar b{letter-spacing:.045em}
+.sim{background:transparent;color:#596761;padding:0 4px;font-weight:400}
+.tapeInfo{background:#fafbf8;color:#364d47}
+.replay button{border-radius:4px}
+.replay input{accent-color:var(--purple)}
+.keys h3,.reading h2,.deeper h3{font:600 1.26rem/1.3 var(--display);letter-spacing:-.025em}
+.reading h2{font-size:1.65rem}
+.keys h3 i.key0{background:#965d0e}
+.keys h3 i{height:2px;width:17px;border-radius:0}
+.tip{border-left:2px solid #b48336;background:#f3eee1;color:#4d473b;border-radius:0;align-items:baseline}
+.tip em,.deeper i{font:italic 1.2rem var(--display);color:var(--brass);background:none}
+.deeper i{padding:0 5px 0 0}
+.deeper i:before{content:"0"}
+@media(min-width:871px){
+.head{height:68px}
+.head nav{gap:clamp(20px,2.5vw,40px)}
+.learn{grid-template-columns:clamp(235px,21vw,285px) minmax(0,1fr);gap:clamp(26px,4vw,65px);margin-top:36px}
+.card.outline{padding-right:clamp(14px,2vw,30px);border-right:1px solid var(--line)}
+}
+@media(max-width:870px){
+.mobilemenu{border-block:1px solid var(--line);padding-inline:0}
+.course{padding-top:14px}
+.learn .outline{margin-bottom:22px}
+}
+@media(max-width:600px){
+.logo{font-size:1.42rem}
+.head nav a{font-size:.84rem}
+.modulehead{gap:8px}
+.module h1{font-size:2.18rem}
+.tabs{gap:24px;margin:10px 0 14px}
+.chartbox:not(.fullscreen){margin-inline:0}
+.tapeInfo{font-size:.73rem;white-space:normal;letter-spacing:-.025em}.tapeInfo span:first-child{white-space:normal}.sim{display:inline;font-size:.67rem}
+.tip{display:block}
+.tip em{display:block;margin-bottom:6px}
+}
 
 </style>
 </head>
@@ -992,7 +1065,6 @@ const pickCls=i=>selected===i?'selected':''
 
 
 let round=0, playhead=Infinity,observer,custom=null
-const flag='<svg class="gold" width="28" height="24" viewBox="0 0 32 26" aria-hidden="true"><path d="M2 20 7 8h16l7 12z" fill="#B87A12"/><path d="M7 8 13 4h14l-4 4z" fill="#FFDC78"/><path d="M23 8 27 4l4 12-1 4z" fill="#875619"/><path d="M4 18 8 9h13l5 9z" fill="#F7BD41"/><path d="m9 14 2-3h7l2 3z" fill="#FFDA77"/></svg>'
 function chartFrame(id,mode='example'){
  const ex=mode==='drill',lab=mode==='lab',session=id===8
  const candle=lab||isTape(id)
@@ -1001,7 +1073,7 @@ function chartFrame(id,mode='example'){
  let count=m?Math.min(m.data.length,playhead):0
  const show=ex?drillRevealed():annotated
  return `<div class="chartbox" data-id="${id}" data-mode="${mode}">
- <div class="chartbar"><div class="row">${session?icon('globe'):flag}<b>${session?'Session map':'XAUUSD'}</b><span class="sep"></span><strong class="tf">${label}</strong>${session?'':`<span class="sim">${lab&&custom?'Your CSV':'Simulated'}</span>`}</div><div class="row">
+ <div class="chartbar"><div class="row">${session?icon('globe'):''}<b>${session?'Session map':'XAUUSD'}</b><span class="sep"></span><strong class="tf">${label}</strong>${session?'':`<span class="sim">${lab&&custom?'Your CSV':'Simulated'}</span>`}</div><div class="row">
  ${!lab&&!session&&!ex&&id!==12?`<button class="toggle row" role="switch" aria-checked="${show}" data-action="annotate"><span>Labels</span><i></i></button><span class="sep"></span>`:''}
  <button class="bare expand" data-action="expand" title="Expand chart" aria-label="Expand chart">${icon('expand',18)}</button></div></div>
  <div class="stage ${id===4?'flow':''}">${session?timeDiagram(sessionTest(ex?round+1:0).d,ex):id===12?ex?exercise().render():explorer():candle?'<div class="plot" tabindex="0" aria-label="Inspect bars with left and right arrows. Press Enter to select in a drill."></div><div class="ohlc"></div>':profile(id,ex,show)}</div>
@@ -1039,14 +1111,14 @@ function draw(el){
  const step=(right-left)/(n-first),body=Math.max(1.35,Math.min(step*.69,32))
  const high=Math.max(...data.map(d=>d.h)),low=Math.min(...data.map(d=>d.l)),pad=Math.max(5,(high-low)*.09)
  const y=p=>top+(high+pad-p)*(bottom-top)/(high-low+2*pad),x=i=>left+(i-first+.5)*step
- const grid='#e9edf3',gray='#64718a',purple='#6945da',teal='#098f7c',red='#e35364',black='#273248'
+ const grid='#e9edf3',gray='#64718a',purple='#965d0e',teal='#098f7c',red='#e35364',black='#273248'
  let out='',over=''
  const rect=(x,y,w,h,fill,r=0)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${fill}"/>`
  const line=(x1,y1,x2,y2,c=grid,t=1,dash='')=>`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${c}" stroke-width="${t}" stroke-dasharray="${dash}"/>`
  const txt=(x,y,s,c=gray,align='start',b=480,size=12)=>`<text x="${x}" y="${y}" dominant-baseline="middle" text-anchor="${align}" font-size="${size}" font-weight="${b}" fill="${c}">${esc(s)}</text>`
  const dot=(i,p,c)=>`<circle cx="${x(i)}" cy="${y(p)}" r="3.6" stroke="${c}" fill="white" stroke-width="1.8"/>`
  const boxes=[]
- function tag(xx,yy,s,col=purple,fill='#f1edff'){
+ function tag(xx,yy,s,col=purple,fill='#f8edda'){
   let len=s.length*6.7+14,L=snap(xx-len/2,2,Math.max(2,right-len-1)),T=snap(yy,13,bottom-9)
   for(let j=0;j<10&&boxes.some(b=>Math.abs(b.T-T)<22&&L<b.L+b.len+4&&L+len+4>b.L);j++)T=snap(yy+(j%2?1:-1)*(1+Math.floor(j/2))*23,12,bottom-9)
   boxes.push({T,L,len})
@@ -1068,7 +1140,7 @@ function draw(el){
  if((show)&&!lab){
   for(const z of m.zones.filter(z=>z.known<n)){
    const a=x(z.i)-step/2
-   out+=rect(a,y(z.hi),right-a,y(z.lo)-y(z.hi),'#ede8ff')+line(a,y(z.lo),right,y(z.lo),purple,1,'4 4')+line(a,y(z.hi),right,y(z.hi),purple,1,'4 4')
+   out+=rect(a,y(z.hi),right-a,y(z.lo)-y(z.hi),'#f8edda')+line(a,y(z.lo),right,y(z.lo),purple,1,'4 4')+line(a,y(z.hi),right,y(z.hi),purple,1,'4 4')
    tag(right-z.title.length*3.4-10,y((z.hi+z.lo)/2),z.title)
   }
   for(const g of m.guides.filter(g=>g.known<n)){
@@ -1155,7 +1227,7 @@ function overview(l){
  const d=depth[current],m=current===12?null:example(current,0)
  return `<p class="intro">${l.intro}</p>${chartFrame(current)}
  <div class="keys">${l.keys.map(([term,descr],i)=>`<div><h3><i class="key${i}"></i>${term}</h3><p>${descr}</p></div>`).join('')}</div>
- <section class="reading"><h2>${current===12?'Compare similar shapes':'Read the gold example'}</h2><p>${current===12?'Switch between b and B. The lower bulge of b tapers into a thin upper tail. B has a second broad peak above the valley. Try combining adjacent rows to see whether the separation remains clear.':m.read||l.read}</p><div class="tip">${icon('bulb',22)}<span>${l.tip}</span></div></section>
+ <section class="reading"><h2>${current===12?'Compare similar shapes':'Reading the chart'}</h2><p>${current===12?'Switch between b and B. The lower bulge of b tapers into a thin upper tail. B has a second broad peak above the valley. Try combining adjacent rows to see whether the separation remains clear.':m.read||l.read}</p><div class="tip"><em>Note</em><span>${l.tip}</span></div></section>
  <section class="deeper">${[0,2,4].map((j,i)=>`<div><i>${i+1}</i><div><h3>${d[j]}</h3><p>${d[j+1]}</p></div></div>`).join('')}</section>
  ${[9,10,11].includes(current)?`<div class="blocklinks">${[9,10,11].map((id,i)=>`<a class="${id===current?'active':''}" href="#learn/${id+1}"><b>${lessons[id].name}</b><span>${['Origin of a break','Failed zone, opposite role','Wick beyond a swing'][i]}</span></a>`).join('')}</div>`:''}
  ${current===5?levelIntro():""}
@@ -1261,8 +1333,8 @@ function popup(title,content){
  if(!modal.open)modal.showModal()
 }
 function header(){
- $('#top').innerHTML=`<div class="wrap head"><a class="logo" href="#learn/${current+1}"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MCA0MCI+PHJlY3Qgd2lkdGg9IjQwIiBoZWlnaHQ9IjQwIiBmaWxsPSIjNjc0NmVjIiByeD0iMTIiLz48cGF0aCBkPSJNOSAyN3YtN203LjMgOVYxM203LjQgMTBWMTBNMzEgMjB2LTciIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2Utd2lkdGg9IjMuOSIvPjwvc3ZnPgo=" alt="" width="36" height="36">Chartwise</a>
- <nav>${navs.map(([url,i,n])=>`<a href="#${url}${url==='learn'?'/'+(current+1):''}" ${page===url?'class="active" aria-current="page"':''}>${icon(i)}${n}</a>`).join('')}</nav>
+ $('#top').innerHTML=`<div class="wrap head"><a class="logo" href="#learn/${current+1}"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MCA0MCI+PHBhdGggZmlsbD0iI2UzYjU2MiIgZD0iTTEgMzEgMTIgMTJoN0w4IDMxem0xMCAwTDI2IDVoN0wxOCAzMXptMTAgMCAxMC0xNyA0IDctNiAxMHoiLz48L3N2Zz4=" alt="" width="36" height="36">Chartwise</a>
+ <nav>${navs.map(([url,i,n])=>`<a href="#${url}${url==='learn'?'/'+(current+1):''}" ${page===url?'class="active" aria-current="page"':''}>${n}</a>`).join('')}</nav>
  <div class="row controls">
  <button class="location" data-action="city" title="Choose Australian time zone">${icon('globe',17)}<span>${city()}</span><b id="now">${clock(new Date(),zone())}</b>${icon('down',15)}</button>
  <span class="sep"></span><button class="settings" data-action="progress" title="Progress and settings" aria-label="Progress and settings">${icon('settings',20)}</button></div></div>`
@@ -1271,12 +1343,13 @@ function footer(){
  return `<footer><span>XAUUSD · Simulated study examples. Trading involves risk.</span><button class="text" data-action="sources">Sources & assumptions</button></footer>`
 }
 function outline(){
+ const chapters={0:"Market structure",3:"Gaps & blocks",7:"Order flow & value",11:"Ranges & timing"}
  let k=doneCount()
  return `<aside class="card outline">
- <button data-action="menu" class="mobilemenu">${icon('layers')}<b>Gold · ICT Foundations</b><span>${k}/13</span>${icon('down',18)}</button>
- <div class="lessons"><div class="course"><h2>Gold · ICT Foundations</h2>
+ <button data-action="menu" class="mobilemenu">${icon('layers')}<b>Gold &amp; ICT</b><span>${k}/13</span>${icon('down',18)}</button>
+ <div class="lessons"><div class="course"><h2>Gold &amp; ICT</h2>
  <div class="between row secondary"><span>${k} of 13 lessons complete</span><strong>${Math.round(100*k/13)}%</strong></div><progress max="13" value="${k}" aria-label="Course progress"></progress></div>
- <div class="items">${order.map(i=>[lessons[i],i]).map(([l,i])=>`<a href="#learn/${i+1}" class="lesson ${i===current?'on':''}" ${i===current?'aria-current="step"':''}>${icon(l.icon,20)}<span>${i===6?'TPO':l.name}</span>${complete(state.lessons[i])?`<i class="pass">${icon('tick',14)}</i>`:i===current?'<i class="present"></i>':state.lessons[i].done||lessonScore(state.lessons[i])?'<i class="half"></i>':'<i class="todo"></i>'}</a>`).join('')}</div>
+ <div class="items">${order.map(i=>[lessons[i],i]).map(([l,i],pos)=>`${chapters[pos]?`<h3 class="chapter">${chapters[pos]}</h3>`:""}<a href="#learn/${i+1}" class="lesson ${i===current?'on':''}" ${i===current?'aria-current="step"':''}><small aria-hidden="true">${two(pos+1)}</small><span>${i===6?'TPO':l.name}</span>${complete(state.lessons[i])?`<i class="pass">${icon('tick',14)}</i>`:i===current?'<i class="present"></i>':state.lessons[i].done||lessonScore(state.lessons[i])?'<i class="half"></i>':'<i class="todo"></i>'}</a>`).join('')}</div>
  <button class="progressLink" data-action="progress">${icon('bars',18)}My progress ${icon('chev',16)}</button></div></aside>`
 }
 function lessonPanel(){
@@ -1286,7 +1359,7 @@ function lessonPanel(){
  <h1>${l.name}${l.abbr?` <span>(${l.abbr})</span>`:''}</h1></div>
  <div class="row acts"><button class="bare ${s.saved?'violet':''}" data-action="bookmark" title="${s.saved?'Remove bookmark':'Bookmark lesson'}" aria-label="Bookmark lesson" aria-pressed="${s.saved}">${icon('save',21,s.saved?'currentColor':'none')}</button>
  <button class="btn note" data-action="lessonNote" aria-label="${note?'Edit note':'Add note'}">${icon('pen',16)}<span>${note?'Edit note':'Add note'}</span></button></div></div>
- <div class="tabs">${[['book','Overview'],['practice','Chart drill'],['quiz','Quiz']].map(([ic,title],i)=>`<a href="#learn/${current+1}${['','/drill','/quiz'][i]}" class="${tab===i?'highlight':''}" ${tab===i?'aria-current="page"':''}>${icon(ic,18)}${title}${i===1&&s.done||i===2&&lessonScore(s)===5?icon('tick',16):''}</a>`).join('')}</div>
+ <div class="tabs">${[['book','Overview'],['practice','Chart drill'],['quiz','Quiz']].map(([ic,title],i)=>`<a href="#learn/${current+1}${['','/drill','/quiz'][i]}" class="${tab===i?'highlight':''}" ${tab===i?'aria-current="page"':''}>${title}${i===1&&s.done||i===2&&lessonScore(s)===5?icon('tick',16):''}</a>`).join('')}</div>
  <div class="body">${tab===0?overview(l):tab===1?drill(l):quiz(l)}</div></article>`
 }
 function feedback(good,why){return `<div class="feedback ${good?'good':'bad'}" role="status"><b>${good?'Correct':'Try again'}</b><p>${why}</p></div>`}
